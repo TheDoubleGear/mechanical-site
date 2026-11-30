@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Novembre 2026",
-  "updated": "2026-11-30 01:50 UTC",
+  "updated": "2026-11-30 11:05 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,20 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-11-30T09:08:47.655Z",
+    "type": "leave",
+    "tag": "#P99C9GVY",
+    "name": "Young B",
+    "townHallLevel": 18
+   },
+   {
+    "time": "2026-11-30T06:15:11.480Z",
+    "type": "leave",
+    "tag": "#9PJUL82RU",
+    "name": "Galaxy junior",
+    "townHallLevel": 17
+   },
    {
     "time": "2026-11-29T21:20:21.648Z",
     "type": "leave",
@@ -94,86 +108,60 @@
     "tag": "#P99C9GVY",
     "name": "Young B",
     "townHallLevel": 18
-   },
-   {
-    "time": "2026-11-28T22:48:46.051Z",
-    "type": "join",
-    "tag": "#22QGLRR8U",
-    "name": "ᵛₛ✨ClishonStenx",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-11-28T22:48:46.051Z",
-    "type": "join",
-    "tag": "#G82QRC09Y",
-    "name": "ᵛₛ✨ Rikas",
-    "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "30/11/26, 02:50",
-   "total": 80431,
+   "asOf": "30/11/26, 12:05",
+   "total": 979,
    "by": {
-    "#989JGRCGR": 3675,
-    "#2PL08PGQ2": 1314,
-    "#PR2CJQJG9": 358,
-    "#828UCPYLJ": 1030,
-    "#2YLRPQJYU": 2635,
-    "#JG8YQ2PG": 2052,
-    "#Y9PY9J9RL": 2630,
-    "#L0PVQPVG8": 2752,
-    "#GLUGJ0UQP": 4258,
-    "#LUPCPVR20": 1887,
-    "#QGY82J8YU": 1825,
-    "#9GLCVPL": 4354,
-    "#22QGLRR8U": 217,
-    "#9LYL0QC": 66,
-    "#9U8LRQUY": 387,
-    "#2C0L2LYQ": 763,
-    "#G82QRC09Y": 119,
-    "#2PLGY0LUQ": 1307,
-    "#JG9U2CJC": 153,
-    "#LLGVG8PCR": 1820,
-    "#8U0099VY": 12625,
-    "#LJVVC8PQ2": 84,
-    "#RUG2QQ22": 118,
-    "#G9QRGVRLP": 10842,
-    "#8VQPPLLPG": 5686,
-    "#8CULJRP9G": 343,
-    "#8GUP8VP88": 155,
-    "#Q0P2CG2PU": 405,
-    "#YGLRCCJQ8": 1374,
-    "#VY2U8PYJ": 288,
-    "#280V80URU": 5118,
-    "#2U8V000L": 456,
-    "#JULVUVRP": 774,
-    "#QLJLV2CYQ": 243,
-    "#8V89JPJG": 89,
-    "#Q0PCUL8R": 1355,
-    "#20J0VQY2J": 1091,
-    "#GRCGVQ0G": 262,
-    "#9UGRGY0YJ": 125,
-    "#Y9CRVQU9Y": 5277,
-    "#20Y0QJR2": 119,
-    "#P99C9GVY": 0,
-    "#9PJUL82RU": 0,
+    "#2PL08PGQ2": 0,
+    "#Y9PY9J9RL": 115,
+    "#L0PVQPVG8": 0,
+    "#JG8YQ2PG": 0,
+    "#2YLRPQJYU": 188,
+    "#PR2CJQJG9": 0,
+    "#828UCPYLJ": 0,
+    "#989JGRCGR": 90,
+    "#LLGVG8PCR": 0,
+    "#YGLRCCJQ8": 0,
+    "#G82QRC09Y": 0,
+    "#9LYL0QC": 92,
+    "#2U8V000L": 0,
+    "#2PLGY0LUQ": 0,
+    "#QGY82J8YU": 101,
+    "#JG9U2CJC": 0,
+    "#9U8LRQUY": 0,
+    "#22QGLRR8U": 0,
+    "#LUPCPVR20": 55,
+    "#8U0099VY": 0,
+    "#VY2U8PYJ": 0,
+    "#LJVVC8PQ2": 0,
+    "#GLUGJ0UQP": 0,
+    "#9GLCVPL": 0,
+    "#280V80URU": 92,
+    "#2C0L2LYQ": 0,
+    "#QLJLV2CYQ": 13,
+    "#RUG2QQ22": 0,
+    "#8V89JPJG": 0,
+    "#Q0PCUL8R": 60,
+    "#8CULJRP9G": 0,
+    "#GRCGVQ0G": 0,
+    "#JULVUVRP": 0,
+    "#8GUP8VP88": 0,
+    "#8VQPPLLPG": 0,
+    "#G9QRGVRLP": 55,
+    "#9UGRGY0YJ": 0,
+    "#Y9CRVQU9Y": 59,
+    "#Q0P2CG2PU": 59,
+    "#20J0VQY2J": 0,
+    "#20Y0QJR2": 0,
     "#GJ9C2JQPY": 0
    }
   },
   "demo": []
  },
  "players": [
-  {
-   "tag": "#989JGRCGR",
-   "name": "boloultra",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 3675
-  },
   {
    "tag": "#2PL08PGQ2",
    "name": "DaxIlmatto",
@@ -182,47 +170,7 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1314
-  },
-  {
-   "tag": "#PR2CJQJG9",
-   "name": "michele",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-20",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 358
-  },
-  {
-   "tag": "#828UCPYLJ",
-   "name": "pachino1234",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 1030
-  },
-  {
-   "tag": "#2YLRPQJYU",
-   "name": "ᵛₛ✨ Mac",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 2635
-  },
-  {
-   "tag": "#JG8YQ2PG",
-   "name": "viruss",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 2052
+   "donations": 0
   },
   {
    "tag": "#Y9PY9J9RL",
@@ -232,7 +180,7 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2630
+   "donations": 115
   },
   {
    "tag": "#L0PVQPVG8",
@@ -242,117 +190,57 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2752
+   "donations": 0
   },
   {
-   "tag": "#GLUGJ0UQP",
-   "name": "aaaaa",
+   "tag": "#JG8YQ2PG",
+   "name": "viruss",
    "th": 19,
    "role": "admin",
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 4258
+   "donations": 0
   },
   {
-   "tag": "#LUPCPVR20",
-   "name": "ᵛₛ✨ Scarab",
+   "tag": "#2YLRPQJYU",
+   "name": "ᵛₛ✨ Mac",
    "th": 19,
    "role": "coLeader",
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1887
+   "donations": 188
   },
   {
-   "tag": "#QGY82J8YU",
-   "name": "ishtarr",
+   "tag": "#PR2CJQJG9",
+   "name": "michele",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-20",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#828UCPYLJ",
+   "name": "pachino1234",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "out",
+   "donations": 0
+  },
+  {
+   "tag": "#989JGRCGR",
+   "name": "boloultra",
    "th": 19,
    "role": "admin",
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1825
-  },
-  {
-   "tag": "#9GLCVPL",
-   "name": "ᵛₛ✨ Andrea❤️",
-   "th": 19,
-   "role": "leader",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 4354
-  },
-  {
-   "tag": "#22QGLRR8U",
-   "name": "ᵛₛ✨ClishonStenx",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 217
-  },
-  {
-   "tag": "#9LYL0QC",
-   "name": "Svik86",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 66
-  },
-  {
-   "tag": "#9U8LRQUY",
-   "name": "Aron",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 387
-  },
-  {
-   "tag": "#2C0L2LYQ",
-   "name": "gabriele",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 763
-  },
-  {
-   "tag": "#G82QRC09Y",
-   "name": "ᵛₛ✨ Rikas",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-11-29",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 119
-  },
-  {
-   "tag": "#2PLGY0LUQ",
-   "name": "RUSTA®️",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 1307
-  },
-  {
-   "tag": "#JG9U2CJC",
-   "name": "fedisbam",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 153
+   "donations": 90
   },
   {
    "tag": "#LLGVG8PCR",
@@ -362,87 +250,7 @@
    "joined": "2026-11-20",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1820
-  },
-  {
-   "tag": "#8U0099VY",
-   "name": "<LEONE>*73",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 12625
-  },
-  {
-   "tag": "#LJVVC8PQ2",
-   "name": "invisibile",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 84
-  },
-  {
-   "tag": "#RUG2QQ22",
-   "name": "ax",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 118
-  },
-  {
-   "tag": "#G9QRGVRLP",
-   "name": "ᵛₛ✨ Kocis",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 10842
-  },
-  {
-   "tag": "#8VQPPLLPG",
-   "name": "MajiinVeg",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 5686
-  },
-  {
-   "tag": "#8CULJRP9G",
-   "name": "ned84",
-   "th": 18,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 343
-  },
-  {
-   "tag": "#8GUP8VP88",
-   "name": "ᵛₛ✨Gerlando",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 155
-  },
-  {
-   "tag": "#Q0P2CG2PU",
-   "name": "Giady",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 405
+   "donations": 0
   },
   {
    "tag": "#YGLRCCJQ8",
@@ -452,27 +260,27 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1374
+   "donations": 0
   },
   {
-   "tag": "#VY2U8PYJ",
-   "name": "Galaxy",
+   "tag": "#G82QRC09Y",
+   "name": "ᵛₛ✨ Rikas",
    "th": 19,
-   "role": "admin",
-   "joined": "2026-11-27",
+   "role": "coLeader",
+   "joined": "2026-11-29",
    "lastCwl": "",
-   "warPref": "out",
-   "donations": 288
+   "warPref": "in",
+   "donations": 0
   },
   {
-   "tag": "#280V80URU",
-   "name": "leo",
+   "tag": "#9LYL0QC",
+   "name": "Svik86",
    "th": 19,
    "role": "admin",
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 5118
+   "donations": 92
   },
   {
    "tag": "#2U8V000L",
@@ -482,17 +290,137 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 456
+   "donations": 0
   },
   {
-   "tag": "#JULVUVRP",
-   "name": "sheyn",
-   "th": 18,
+   "tag": "#2PLGY0LUQ",
+   "name": "RUSTA®️",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#QGY82J8YU",
+   "name": "ishtarr",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 101
+  },
+  {
+   "tag": "#JG9U2CJC",
+   "name": "fedisbam",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#9U8LRQUY",
+   "name": "Aron",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#22QGLRR8U",
+   "name": "ᵛₛ✨ClishonStenx",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#LUPCPVR20",
+   "name": "ᵛₛ✨ Scarab",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 55
+  },
+  {
+   "tag": "#8U0099VY",
+   "name": "<LEONE>*73",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#VY2U8PYJ",
+   "name": "Galaxy",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-27",
+   "lastCwl": "",
+   "warPref": "out",
+   "donations": 0
+  },
+  {
+   "tag": "#LJVVC8PQ2",
+   "name": "invisibile",
+   "th": 19,
    "role": "admin",
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "out",
-   "donations": 774
+   "donations": 0
+  },
+  {
+   "tag": "#GLUGJ0UQP",
+   "name": "aaaaa",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#9GLCVPL",
+   "name": "ᵛₛ✨ Andrea❤️",
+   "th": 19,
+   "role": "leader",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#280V80URU",
+   "name": "leo",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 92
+  },
+  {
+   "tag": "#2C0L2LYQ",
+   "name": "gabriele",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
   },
   {
    "tag": "#QLJLV2CYQ",
@@ -502,7 +430,17 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 243
+   "donations": 13
+  },
+  {
+   "tag": "#RUG2QQ22",
+   "name": "ax",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
   },
   {
    "tag": "#8V89JPJG",
@@ -512,7 +450,7 @@
    "joined": "2026-11-28",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 89
+   "donations": 0
   },
   {
    "tag": "#Q0PCUL8R",
@@ -522,17 +460,17 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1355
+   "donations": 60
   },
   {
-   "tag": "#20J0VQY2J",
-   "name": "Max®️",
+   "tag": "#8CULJRP9G",
+   "name": "ned84",
    "th": 18,
    "role": "admin",
    "joined": "2026-11-15",
    "lastCwl": "",
-   "warPref": "in",
-   "donations": 1091
+   "warPref": "out",
+   "donations": 0
   },
   {
    "tag": "#GRCGVQ0G",
@@ -542,7 +480,47 @@
    "joined": "2026-11-25",
    "lastCwl": "",
    "warPref": "out",
-   "donations": 262
+   "donations": 0
+  },
+  {
+   "tag": "#JULVUVRP",
+   "name": "sheyn",
+   "th": 18,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#8GUP8VP88",
+   "name": "ᵛₛ✨Gerlando",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#8VQPPLLPG",
+   "name": "MajiinVeg",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#G9QRGVRLP",
+   "name": "ᵛₛ✨ Kocis",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 55
   },
   {
    "tag": "#9UGRGY0YJ",
@@ -552,7 +530,7 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "out",
-   "donations": 125
+   "donations": 0
   },
   {
    "tag": "#Y9CRVQU9Y",
@@ -562,7 +540,27 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 5277
+   "donations": 59
+  },
+  {
+   "tag": "#Q0P2CG2PU",
+   "name": "Giady",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 59
+  },
+  {
+   "tag": "#20J0VQY2J",
+   "name": "Max®️",
+   "th": 18,
+   "role": "admin",
+   "joined": "2026-11-15",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
   },
   {
    "tag": "#20Y0QJR2",
@@ -572,26 +570,6 @@
    "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 119
-  },
-  {
-   "tag": "#P99C9GVY",
-   "name": "Young B",
-   "th": 18,
-   "role": "admin",
-   "joined": "2026-11-29",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 0
-  },
-  {
-   "tag": "#9PJUL82RU",
-   "name": "Galaxy junior",
-   "th": 17,
-   "role": "admin",
-   "joined": "2026-11-29",
-   "lastCwl": "",
-   "warPref": "out",
    "donations": 0
   },
   {
@@ -3989,7 +3967,10 @@
       "s": 2,
       "eth": 18
      },
-     null
+     {
+      "s": 3,
+      "eth": 18
+     }
     ],
     "DaxIlmatto": [
      {
@@ -4002,15 +3983,24 @@
      }
     ],
     "K̸I̸L̸L̸E̸R̸☠︎︎": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "willer": [
      null,
      null
     ],
     "NOT PEKUS": [
-     null,
+     {
+      "s": 2,
+      "eth": 19
+     },
      null
     ],
     "ᵛₛ✨ Rikas": [
@@ -4024,12 +4014,24 @@
      }
     ],
     "Svik86": [
-     null,
-     null
+     {
+      "s": 2,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "Kakashi Hatake": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "Caronte": [
      {
@@ -4059,7 +4061,10 @@
      }
     ],
     "ishtarr": [
-     null,
+     {
+      "s": 2,
+      "eth": 19
+     },
      null
     ],
     "fedisbam": [
@@ -4109,7 +4114,10 @@
       "s": 2,
       "eth": 19
      },
-     null
+     {
+      "s": 2,
+      "eth": 19
+     }
     ],
     "ᵛₛ✨ Scarab": [
      {
@@ -4140,7 +4148,10 @@
       "s": 2,
       "eth": 19
      },
-     null
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "ᵛₛ✨ Andrea❤️": [
      {
@@ -4178,8 +4189,14 @@
      null
     ],
     "Giady": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "boloultra": [
      null,
@@ -4341,7 +4358,7 @@
     "Svik86": 6,
     "Kakashi Hatake": 6,
     "Caronte": 6,
-    "Young B": 1,
+    "Young B": 6,
     "Vercingetorige": 6,
     "CONAN": 6,
     "RUSTA®️": 6,
@@ -4372,7 +4389,10 @@
     "pachino1234": 6,
     "lello leo": 6,
     "Giady": 6,
-    "boloultra": 1
+    "boloultra": 1,
+    "lefleurdumal": 0,
+    "Max®️": 0,
+    "Andrea": 0
    }
   }
  ],
