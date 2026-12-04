@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-03 16:46 UTC",
+  "updated": "2026-12-04 09:06 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,20 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-04T00:13:47.581Z",
+    "type": "leave",
+    "tag": "#LJPRCUG0",
+    "name": "Maky",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-03T19:30:29.423Z",
+    "type": "leave",
+    "tag": "#2C0L2LYQ",
+    "name": "gabriele",
+    "townHallLevel": 19
+   },
    {
     "time": "2026-12-03T13:00:25.130Z",
     "type": "leave",
@@ -94,32 +108,16 @@
     "tag": "#Y9PY9J9RL",
     "name": "Caronte",
     "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-02T16:38:19.950Z",
-    "type": "leave",
-    "tag": "#GLUGJ0UQP",
-    "name": "aaaaa",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-02T15:49:46.978Z",
-    "type": "leave",
-    "tag": "#22QGLRR8U",
-    "name": "ᵛₛ✨ClishonStenx",
-    "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "03/12/26, 17:46",
-   "total": 481,
+   "asOf": "04/12/26, 10:06",
+   "total": 302,
    "by": {
-    "#2C0L2LYQ": 179,
     "#2U8V000L": 55,
     "#8CULJRP9G": 70,
     "#8V89JPJG": 0,
-    "#LJPRCUG0": 0,
     "#GRCGVQ0G": 177,
     "#9UGRGY0YJ": 0,
     "#8RP2VLRVR": 0,
@@ -129,16 +127,6 @@
   "demo": []
  },
  "players": [
-  {
-   "tag": "#2C0L2LYQ",
-   "name": "gabriele",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-11-15",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 179
-  },
   {
    "tag": "#2U8V000L",
    "name": "Vercingetorige",
@@ -166,17 +154,7 @@
    "role": "admin",
    "joined": "2026-11-28",
    "lastCwl": "",
-   "warPref": "out",
-   "donations": 0
-  },
-  {
-   "tag": "#LJPRCUG0",
-   "name": "Maky",
-   "th": 19,
-   "role": "member",
-   "joined": "2026-12-02",
-   "lastCwl": "",
-   "warPref": "out",
+   "warPref": "in",
    "donations": 0
   },
   {
