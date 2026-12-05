@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-05 01:12 UTC",
+  "updated": "2026-12-05 09:33 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,27 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-05T08:56:59.677Z",
+    "type": "join",
+    "tag": "#G82QRC09Y",
+    "name": "ᵛₛ✨ Rikas",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-05T08:56:59.677Z",
+    "type": "leave",
+    "tag": "#GJ9C2JQPY",
+    "name": "ᵛₛ✨ Nike",
+    "townHallLevel": 10
+   },
+   {
+    "time": "2026-12-05T08:56:59.677Z",
+    "type": "join",
+    "tag": "#R9UCR9GPR",
+    "name": "ᵛₛ✨ DIANA",
+    "townHallLevel": 6
+   },
    {
     "time": "2026-12-04T23:28:22.307Z",
     "type": "leave",
@@ -87,35 +108,15 @@
     "tag": "#YGLRCCJQ8",
     "name": "NOT PEKUS",
     "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-04T19:27:52.660Z",
-    "type": "leave",
-    "tag": "#989JGRCGR",
-    "name": "boloultra",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-04T19:27:52.660Z",
-    "type": "leave",
-    "tag": "#JG8YQ2PG",
-    "name": "viruss",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-04T19:09:38.955Z",
-    "type": "leave",
-    "tag": "#2YLRPQJYU",
-    "name": "ᵛₛ✨ Mac",
-    "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "05/12/26, 02:12",
+   "asOf": "05/12/26, 10:33",
    "total": 485,
    "by": {
     "#2U8V000L": 55,
+    "#G82QRC09Y": 0,
     "#YGLRCCJQ8": 0,
     "#9YCUCCCY": 0,
     "#8CULJRP9G": 164,
@@ -125,7 +126,7 @@
     "#GRCGVQ0G": 177,
     "#9UGRGY0YJ": 0,
     "#8RP2VLRVR": 0,
-    "#GJ9C2JQPY": 0
+    "#R9UCR9GPR": 0
    }
   },
   "demo": []
@@ -140,6 +141,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 55
+  },
+  {
+   "tag": "#G82QRC09Y",
+   "name": "ᵛₛ✨ Rikas",
+   "th": 19,
+   "role": "leader",
+   "joined": "2026-12-05",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
   },
   {
    "tag": "#YGLRCCJQ8",
@@ -232,11 +243,11 @@
    "donations": 0
   },
   {
-   "tag": "#GJ9C2JQPY",
-   "name": "ᵛₛ✨ Nike",
-   "th": 10,
-   "role": "leader",
-   "joined": "2026-11-15",
+   "tag": "#R9UCR9GPR",
+   "name": "ᵛₛ✨ DIANA",
+   "th": 6,
+   "role": "admin",
+   "joined": "2026-12-05",
    "lastCwl": "",
    "warPref": "in",
    "donations": 0
@@ -798,6 +809,7 @@
     "Svik86": 6,
     "ned84": 6,
     "fedisbam": 6,
+    "arda": 6,
     "viruss": 6,
     "MasterLollerman": 6,
     "Aron": 6,
@@ -808,6 +820,7 @@
     "ᵛₛ✨ Kocis": 6,
     "aaaaa": 6,
     "ᵛₛ✨ Nike": 6,
+    "ᵛₛ✨ DIANA": 6,
     "ᵛₛ✨ Andrea❤️": 6,
     "pachino1234": 6,
     "boloultra": 6
