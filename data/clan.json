@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-05 09:33 UTC",
+  "updated": "2026-12-05 18:38 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -26,101 +26,105 @@
   },
   "moves": [
    {
-    "time": "2026-12-05T08:56:59.677Z",
+    "time": "2026-12-05T18:17:54.124Z",
     "type": "join",
     "tag": "#G82QRC09Y",
     "name": "ᵛₛ✨ Rikas",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-05T08:56:59.677Z",
-    "type": "leave",
-    "tag": "#GJ9C2JQPY",
-    "name": "ᵛₛ✨ Nike",
-    "townHallLevel": 10
-   },
-   {
-    "time": "2026-12-05T08:56:59.677Z",
+    "time": "2026-12-05T16:41:02.347Z",
     "type": "join",
-    "tag": "#R9UCR9GPR",
-    "name": "ᵛₛ✨ DIANA",
-    "townHallLevel": 6
-   },
-   {
-    "time": "2026-12-04T23:28:22.307Z",
-    "type": "leave",
-    "tag": "#9U8LRQUY",
-    "name": "Aron",
+    "tag": "#22QGLRR8U",
+    "name": "ᵛₛ✨ClishonStenx",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-04T23:28:22.307Z",
-    "type": "leave",
-    "tag": "#GLUGJ0UQP",
-    "name": "aaaaa",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-04T23:09:45.595Z",
-    "type": "leave",
-    "tag": "#2PL08PGQ2",
-    "name": "DaxIlmatto",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-04T21:18:38.899Z",
-    "type": "leave",
-    "tag": "#8GUP8VP88",
-    "name": "ᵛₛ✨Gerlando",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-04T21:00:12.772Z",
+    "time": "2026-12-05T16:21:40.305Z",
     "type": "join",
-    "tag": "#9U8LRQUY",
-    "name": "Aron",
+    "tag": "#9GLCVPL",
+    "name": "ᵛₛ✨ Andrea❤️",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-04T21:00:12.772Z",
-    "type": "leave",
-    "tag": "#G82QRC09Y",
-    "name": "ᵛₛ✨ Rikas",
+    "time": "2026-12-05T16:02:20.809Z",
+    "type": "join",
+    "tag": "#2YLRPQJYU",
+    "name": "ᵛₛ✨ Mac",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-04T20:23:27.195Z",
-    "type": "leave",
-    "tag": "#GRPYP89YR",
-    "name": "Mods",
+    "time": "2026-12-05T16:02:20.809Z",
+    "type": "join",
+    "tag": "#G9QRGVRLP",
+    "name": "ᵛₛ✨ Kocis",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-04T20:23:27.195Z",
+    "time": "2026-12-05T15:42:57.025Z",
     "type": "leave",
     "tag": "#PR2CJQJG9",
     "name": "michele",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-04T19:46:07.781Z",
+    "time": "2026-12-05T15:04:14.462Z",
     "type": "join",
+    "tag": "#Q09UUGGPC",
+    "name": "Sasuke",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-05T12:10:10.497Z",
+    "type": "join",
+    "tag": "#PR2CJQJG9",
+    "name": "michele",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-05T11:31:29.916Z",
+    "type": "leave",
+    "tag": "#G82QRC09Y",
+    "name": "ᵛₛ✨ Rikas",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-05T10:52:51.409Z",
+    "type": "leave",
     "tag": "#YGLRCCJQ8",
     "name": "NOT PEKUS",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-05T09:54:54.436Z",
+    "type": "leave",
+    "tag": "#9YCUCCCY",
+    "name": "Sputnik",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-05T09:54:54.436Z",
+    "type": "join",
+    "tag": "#GLUGJ0UQP",
+    "name": "aaaaa",
     "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "05/12/26, 10:33",
-   "total": 485,
+   "asOf": "05/12/26, 19:38",
+   "total": 988,
    "by": {
+    "#Q09UUGGPC": 1,
+    "#2YLRPQJYU": 222,
+    "#22QGLRR8U": 94,
+    "#9GLCVPL": 64,
+    "#GLUGJ0UQP": 58,
     "#2U8V000L": 55,
     "#G82QRC09Y": 0,
-    "#YGLRCCJQ8": 0,
-    "#9YCUCCCY": 0,
-    "#8CULJRP9G": 164,
+    "#G9QRGVRLP": 64,
     "#Q0P2CG2PU": 0,
+    "#8CULJRP9G": 164,
     "#8VQPPLLPG": 89,
     "#8V89JPJG": 0,
     "#GRCGVQ0G": 177,
@@ -132,6 +136,56 @@
   "demo": []
  },
  "players": [
+  {
+   "tag": "#Q09UUGGPC",
+   "name": "Sasuke",
+   "th": 19,
+   "role": "member",
+   "joined": "2026-12-05",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 1
+  },
+  {
+   "tag": "#2YLRPQJYU",
+   "name": "ᵛₛ✨ Mac",
+   "th": 19,
+   "role": "member",
+   "joined": "2026-12-05",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 222
+  },
+  {
+   "tag": "#22QGLRR8U",
+   "name": "ᵛₛ✨ClishonStenx",
+   "th": 19,
+   "role": "member",
+   "joined": "2026-12-05",
+   "lastCwl": "",
+   "warPref": "out",
+   "donations": 94
+  },
+  {
+   "tag": "#9GLCVPL",
+   "name": "ᵛₛ✨ Andrea❤️",
+   "th": 19,
+   "role": "member",
+   "joined": "2026-12-05",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 64
+  },
+  {
+   "tag": "#GLUGJ0UQP",
+   "name": "aaaaa",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-05",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 58
+  },
   {
    "tag": "#2U8V000L",
    "name": "Vercingetorige",
@@ -146,25 +200,25 @@
    "tag": "#G82QRC09Y",
    "name": "ᵛₛ✨ Rikas",
    "th": 19,
-   "role": "leader",
+   "role": "member",
    "joined": "2026-12-05",
    "lastCwl": "",
    "warPref": "in",
    "donations": 0
   },
   {
-   "tag": "#YGLRCCJQ8",
-   "name": "NOT PEKUS",
+   "tag": "#G9QRGVRLP",
+   "name": "ᵛₛ✨ Kocis",
    "th": 19,
-   "role": "admin",
+   "role": "member",
    "joined": "2026-12-05",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 0
+   "donations": 64
   },
   {
-   "tag": "#9YCUCCCY",
-   "name": "Sputnik",
+   "tag": "#Q0P2CG2PU",
+   "name": "Giady",
    "th": 19,
    "role": "admin",
    "joined": "2026-12-04",
@@ -181,16 +235,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 164
-  },
-  {
-   "tag": "#Q0P2CG2PU",
-   "name": "Giady",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-04",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 0
   },
   {
    "tag": "#8VQPPLLPG",
@@ -246,7 +290,7 @@
    "tag": "#R9UCR9GPR",
    "name": "ᵛₛ✨ DIANA",
    "th": 6,
-   "role": "admin",
+   "role": "leader",
    "joined": "2026-12-05",
    "lastCwl": "",
    "warPref": "in",
@@ -642,6 +686,160 @@
     "Giady": 19,
     "boloultra": 19
    }
+  },
+  {
+   "id": "20261204T184531.000Z",
+   "label": "06/12",
+   "opponent": "غضب الاسود",
+   "end": "2026-12-06",
+   "result": "",
+   "atk": {
+    "DaxIlmatto": [
+     null,
+     null
+    ],
+    "willer": [
+     null,
+     null
+    ],
+    "ᵛₛ✨ Rikas": [
+     null,
+     null
+    ],
+    "Svik86": [
+     null,
+     null
+    ],
+    "Sputnik": [
+     null,
+     null
+    ],
+    "Vercingetorige": [
+     null,
+     null
+    ],
+    "ned84": [
+     null,
+     null
+    ],
+    "arda": [
+     null,
+     null
+    ],
+    "viruss": [
+     null,
+     null
+    ],
+    "MasterLollerman": [
+     null,
+     null
+    ],
+    "ᵛₛ✨ Mac": [
+     {
+      "s": 2,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "Kakashi Gaiden": [
+     null,
+     null
+    ],
+    "michele": [
+     null,
+     null
+    ],
+    "Sasuke": [
+     null,
+     null
+    ],
+    "ᵛₛ✨ClishonStenx": [
+     null,
+     null
+    ],
+    "ᵛₛ✨Gerlando": [
+     null,
+     null
+    ],
+    "MajiinVeg": [
+     null,
+     null
+    ],
+    "Mods": [
+     null,
+     null
+    ],
+    "ᵛₛ✨ Kocis": [
+     {
+      "s": 2,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "aaaaa": [
+     null,
+     null
+    ],
+    "ᵛₛ✨ Nike": [
+     null,
+     null
+    ],
+    "ᵛₛ✨ Andrea❤️": [
+     null,
+     null
+    ],
+    "lefleurdumal": [
+     null,
+     null
+    ],
+    "Giady": [
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "boloultra": [
+     null,
+     null
+    ]
+   },
+   "th": {
+    "DaxIlmatto": 19,
+    "willer": 19,
+    "ᵛₛ✨ Rikas": 19,
+    "Svik86": 19,
+    "Sputnik": 19,
+    "Vercingetorige": 19,
+    "ned84": 19,
+    "arda": 19,
+    "viruss": 19,
+    "MasterLollerman": 19,
+    "ᵛₛ✨ Mac": 19,
+    "Kakashi Gaiden": 15,
+    "michele": 19,
+    "Sasuke": 19,
+    "ᵛₛ✨ClishonStenx": 19,
+    "ᵛₛ✨Gerlando": 19,
+    "MajiinVeg": 19,
+    "Mods": 19,
+    "ᵛₛ✨ Kocis": 19,
+    "aaaaa": 19,
+    "ᵛₛ✨ Nike": 10,
+    "ᵛₛ✨ Andrea❤️": 19,
+    "lefleurdumal": 19,
+    "Giady": 19,
+    "boloultra": 19
+   }
   }
  ],
  "cwl": {
@@ -805,6 +1003,7 @@
    "label": "4/12",
    "att": {
     "ax": 6,
+    "NOT PEKUS": 6,
     "ᵛₛ✨ Rikas": 6,
     "Svik86": 6,
     "ned84": 6,
@@ -816,6 +1015,7 @@
     "ᵛₛ✨ Mac": 6,
     "ᵛₛ✨ClishonStenx": 6,
     "ᵛₛ✨Gerlando": 6,
+    "MajiinVeg": 6,
     "<LEONE>*73": 6,
     "ᵛₛ✨ Kocis": 6,
     "aaaaa": 6,
@@ -823,6 +1023,7 @@
     "ᵛₛ✨ DIANA": 6,
     "ᵛₛ✨ Andrea❤️": 6,
     "pachino1234": 6,
+    "Giady": 6,
     "boloultra": 6
    }
   }
