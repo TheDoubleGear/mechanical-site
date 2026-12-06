@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-06 00:46 UTC",
+  "updated": "2026-12-06 08:32 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,41 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-06T07:53:33.697Z",
+    "type": "leave",
+    "tag": "#GQR98QQP8",
+    "name": "MasterLollerman",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-06T07:34:07.889Z",
+    "type": "leave",
+    "tag": "#2YLRPQJYU",
+    "name": "ᵛₛ✨ Mac",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-06T07:34:07.889Z",
+    "type": "leave",
+    "tag": "#G9QRGVRLP",
+    "name": "ᵛₛ✨ Kocis",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-06T06:55:17.300Z",
+    "type": "leave",
+    "tag": "#JG8YQ2PG",
+    "name": "viruss",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-06T02:04:05.291Z",
+    "type": "join",
+    "tag": "#GQR98QQP8",
+    "name": "MasterLollerman",
+    "townHallLevel": 19
+   },
    {
     "time": "2026-12-06T00:27:02.279Z",
     "type": "leave",
@@ -73,53 +108,15 @@
     "tag": "#9YCUCCCY",
     "name": "Sputnik",
     "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-05T21:50:50.151Z",
-    "type": "leave",
-    "tag": "#22QGLRR8U",
-    "name": "ᵛₛ✨ClishonStenx",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-05T21:50:50.151Z",
-    "type": "leave",
-    "tag": "#GRPYP89YR",
-    "name": "Mods",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-05T21:31:26.293Z",
-    "type": "join",
-    "tag": "#9PJUL82RU",
-    "name": "Galaxy junior",
-    "townHallLevel": 17
-   },
-   {
-    "time": "2026-12-05T21:31:26.293Z",
-    "type": "join",
-    "tag": "#9YCUCCCY",
-    "name": "Sputnik",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-05T21:31:26.293Z",
-    "type": "leave",
-    "tag": "#GLUGJ0UQP",
-    "name": "aaaaa",
-    "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "06/12/26, 01:46",
-   "total": 1410,
+   "asOf": "06/12/26, 09:32",
+   "total": 1084,
    "by": {
-    "#JG8YQ2PG": 0,
-    "#2YLRPQJYU": 287,
     "#2U8V000L": 55,
-    "#VY2U8PYJ": 216,
-    "#G9QRGVRLP": 158,
+    "#VY2U8PYJ": 335,
     "#Q0P2CG2PU": 82,
     "#8CULJRP9G": 251,
     "#8VQPPLLPG": 184,
@@ -134,26 +131,6 @@
   "demo": []
  },
  "players": [
-  {
-   "tag": "#JG8YQ2PG",
-   "name": "viruss",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-06",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 0
-  },
-  {
-   "tag": "#2YLRPQJYU",
-   "name": "ᵛₛ✨ Mac",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-05",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 287
-  },
   {
    "tag": "#2U8V000L",
    "name": "Vercingetorige",
@@ -172,17 +149,7 @@
    "joined": "2026-12-06",
    "lastCwl": "",
    "warPref": "out",
-   "donations": 216
-  },
-  {
-   "tag": "#G9QRGVRLP",
-   "name": "ᵛₛ✨ Kocis",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-05",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 158
+   "donations": 335
   },
   {
    "tag": "#Q0P2CG2PU",
@@ -683,8 +650,14 @@
      }
     ],
     "willer": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 13
+     },
+     {
+      "s": 1,
+      "eth": 19
+     }
     ],
     "ᵛₛ✨ Rikas": [
      {
@@ -795,7 +768,10 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 1,
+      "eth": 19
+     }
     ],
     "Mods": [
      {
@@ -1050,6 +1026,7 @@
    "label": "4/12",
    "att": {
     "ax": 6,
+    "willer": 6,
     "NOT PEKUS": 6,
     "ᵛₛ✨ Rikas": 6,
     "Svik86": 6,
