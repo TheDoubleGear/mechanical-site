@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-06 23:56 UTC",
+  "updated": "2026-12-07 06:42 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,27 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-07T06:15:13.324Z",
+    "type": "leave",
+    "tag": "#2YLRPQJYU",
+    "name": "ᵛₛ✨ Mac",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-07T06:15:13.324Z",
+    "type": "leave",
+    "tag": "#G9QRGVRLP",
+    "name": "ᵛₛ✨ Kocis",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-07T01:23:29.937Z",
+    "type": "leave",
+    "tag": "#9LYL0QC",
+    "name": "Svik86",
+    "townHallLevel": 19
+   },
    {
     "time": "2026-12-06T23:46:01.118Z",
     "type": "leave",
@@ -87,42 +108,18 @@
     "tag": "#989JGRCGR",
     "name": "boloultra",
     "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-06T20:51:04.043Z",
-    "type": "leave",
-    "tag": "#GQR98QQP8",
-    "name": "MasterLollerman",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-06T20:31:37.181Z",
-    "type": "leave",
-    "tag": "#2PL08PGQ2",
-    "name": "DaxIlmatto",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-06T20:31:37.181Z",
-    "type": "leave",
-    "tag": "#8CULJRP9G",
-    "name": "ned84",
-    "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "07/12/26, 00:56",
-   "total": 1498,
+   "asOf": "07/12/26, 07:42",
+   "total": 624,
    "by": {
-    "#2YLRPQJYU": 248,
-    "#QGY82J8YU": 7,
-    "#9LYL0QC": 0,
     "#2U8V000L": 55,
-    "#VY2U8PYJ": 60,
-    "#G9QRGVRLP": 626,
-    "#Q0P2CG2PU": 141,
+    "#QGY82J8YU": 7,
     "#8VQPPLLPG": 184,
+    "#VY2U8PYJ": 60,
+    "#Q0P2CG2PU": 141,
     "#8V89JPJG": 0,
     "#GRCGVQ0G": 177,
     "#9UGRGY0YJ": 0,
@@ -138,14 +135,14 @@
  },
  "players": [
   {
-   "tag": "#2YLRPQJYU",
-   "name": "ᵛₛ✨ Mac",
+   "tag": "#2U8V000L",
+   "name": "Vercingetorige",
    "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-06",
+   "role": "admin",
+   "joined": "2026-11-15",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 248
+   "donations": 55
   },
   {
    "tag": "#QGY82J8YU",
@@ -158,24 +155,14 @@
    "donations": 7
   },
   {
-   "tag": "#9LYL0QC",
-   "name": "Svik86",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-06",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 0
-  },
-  {
-   "tag": "#2U8V000L",
-   "name": "Vercingetorige",
+   "tag": "#8VQPPLLPG",
+   "name": "MajiinVeg",
    "th": 19,
    "role": "admin",
-   "joined": "2026-11-15",
+   "joined": "2026-12-04",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 55
+   "donations": 184
   },
   {
    "tag": "#VY2U8PYJ",
@@ -188,16 +175,6 @@
    "donations": 60
   },
   {
-   "tag": "#G9QRGVRLP",
-   "name": "ᵛₛ✨ Kocis",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-06",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 626
-  },
-  {
    "tag": "#Q0P2CG2PU",
    "name": "Giady",
    "th": 19,
@@ -206,16 +183,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 141
-  },
-  {
-   "tag": "#8VQPPLLPG",
-   "name": "MajiinVeg",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-04",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 184
   },
   {
    "tag": "#8V89JPJG",
