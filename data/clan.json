@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-07 20:30 UTC",
+  "updated": "2026-12-08 06:59 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -26,140 +26,116 @@
   },
   "moves": [
    {
-    "time": "2026-12-07T18:53:38.256Z",
-    "type": "join",
-    "tag": "#22QGLRR8U",
-    "name": "ᵛₛ✨ClishonStenx",
+    "time": "2026-12-08T06:14:17.919Z",
+    "type": "leave",
+    "tag": "#9LYL0QC",
+    "name": "Svik86",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-07T18:53:38.256Z",
+    "time": "2026-12-07T23:45:21.561Z",
     "type": "join",
-    "tag": "#GR9CLQ9UY",
-    "name": "crAnto10",
-    "townHallLevel": 15
-   },
-   {
-    "time": "2026-12-07T17:55:16.833Z",
-    "type": "join",
-    "tag": "#92VGC8LCC",
-    "name": "MikDark94",
+    "tag": "#9LYL0QC",
+    "name": "Svik86",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-07T17:55:16.833Z",
-    "type": "join",
-    "tag": "#9GLCVPL",
-    "name": "ᵛₛ✨ Andrea❤️",
+    "time": "2026-12-07T23:45:21.561Z",
+    "type": "leave",
+    "tag": "#VY2U8PYJ",
+    "name": "Galaxy",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-07T17:35:49.867Z",
+    "time": "2026-12-07T23:06:27.922Z",
     "type": "join",
+    "tag": "#G82QRC09Y",
+    "name": "ᵛₛ✨ Rikas",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-07T23:06:27.922Z",
+    "type": "leave",
     "tag": "#Q09UUGGPC",
     "name": "Sasuke",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-07T16:56:56.321Z",
+    "time": "2026-12-07T22:47:01.103Z",
     "type": "join",
-    "tag": "#2PL08PGQ2",
-    "name": "DaxIlmatto",
-    "townHallLevel": 19
+    "tag": "#9PJUL82RU",
+    "name": "Galaxy junior",
+    "townHallLevel": 17
    },
    {
-    "time": "2026-12-07T16:18:01.182Z",
-    "type": "leave",
-    "tag": "#92VGC8LCC",
-    "name": "MikDark94",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-07T16:18:01.182Z",
-    "type": "join",
-    "tag": "#G9QRGVRLP",
-    "name": "ᵛₛ✨ Kocis",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-07T16:18:01.182Z",
+    "time": "2026-12-07T22:47:01.103Z",
     "type": "join",
     "tag": "#GQR98QQP8",
     "name": "MasterLollerman",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-07T15:58:34.374Z",
+    "time": "2026-12-07T22:47:01.103Z",
     "type": "join",
-    "tag": "#2YLRPQJYU",
-    "name": "ᵛₛ✨ Mac",
-    "townHallLevel": 19
+    "tag": "#P99C9GVY",
+    "name": "Young B",
+    "townHallLevel": 18
    },
    {
-    "time": "2026-12-07T14:40:47.149Z",
-    "type": "join",
-    "tag": "#92VGC8LCC",
-    "name": "MikDark94",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-07T12:24:39.468Z",
+    "time": "2026-12-07T22:27:35.246Z",
     "type": "leave",
-    "tag": "#QGY82J8YU",
-    "name": "ishtarr",
+    "tag": "#8U0099VY",
+    "name": "<LEONE>*73",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-07T22:27:35.246Z",
+    "type": "leave",
+    "tag": "#9PJUL82RU",
+    "name": "Galaxy junior",
+    "townHallLevel": 17
+   },
+   {
+    "time": "2026-12-07T22:27:35.246Z",
+    "type": "leave",
+    "tag": "#P99C9GVY",
+    "name": "Young B",
+    "townHallLevel": 18
+   },
+   {
+    "time": "2026-12-07T22:08:07.429Z",
+    "type": "join",
+    "tag": "#8U0099VY",
+    "name": "<LEONE>*73",
     "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "07/12/26, 21:30",
-   "total": 1794,
+   "asOf": "08/12/26, 07:59",
+   "total": 1424,
    "by": {
-    "#2PL08PGQ2": 335,
-    "#92VGC8LCC": 538,
-    "#2YLRPQJYU": 0,
-    "#Q09UUGGPC": 20,
-    "#22QGLRR8U": 0,
-    "#9GLCVPL": 87,
+    "#2YLRPQJYU": 127,
+    "#G9QRGVRLP": 346,
+    "#Q0P2CG2PU": 358,
     "#2U8V000L": 55,
-    "#Q0P2CG2PU": 150,
-    "#G9QRGVRLP": 188,
     "#8VQPPLLPG": 184,
-    "#VY2U8PYJ": 60,
+    "#G82QRC09Y": 89,
+    "#GQR98QQP8": 88,
     "#8V89JPJG": 0,
     "#GRCGVQ0G": 177,
     "#9UGRGY0YJ": 0,
     "#YC90YGY9Y": 0,
-    "#P99C9GVY": 0,
     "#R9YJPL2G0": 0,
-    "#9PJUL82RU": 0,
     "#8RP2VLRVR": 0,
+    "#P99C9GVY": 0,
+    "#9PJUL82RU": 0,
     "#R9UCR9GPR": 0
    }
   },
   "demo": []
  },
  "players": [
-  {
-   "tag": "#2PL08PGQ2",
-   "name": "DaxIlmatto",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-07",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 335
-  },
-  {
-   "tag": "#92VGC8LCC",
-   "name": "MikDark94",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-07",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 538
-  },
   {
    "tag": "#2YLRPQJYU",
    "name": "ᵛₛ✨ Mac",
@@ -168,37 +144,27 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 0
+   "donations": 127
   },
   {
-   "tag": "#Q09UUGGPC",
-   "name": "Sasuke",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-07",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 20
-  },
-  {
-   "tag": "#22QGLRR8U",
-   "name": "ᵛₛ✨ClishonStenx",
-   "th": 19,
-   "role": "member",
-   "joined": "2026-12-07",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 0
-  },
-  {
-   "tag": "#9GLCVPL",
-   "name": "ᵛₛ✨ Andrea❤️",
+   "tag": "#G9QRGVRLP",
+   "name": "ᵛₛ✨ Kocis",
    "th": 19,
    "role": "coLeader",
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 87
+   "donations": 346
+  },
+  {
+   "tag": "#Q0P2CG2PU",
+   "name": "Giady",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-04",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 358
   },
   {
    "tag": "#2U8V000L",
@@ -211,26 +177,6 @@
    "donations": 55
   },
   {
-   "tag": "#Q0P2CG2PU",
-   "name": "Giady",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-04",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 150
-  },
-  {
-   "tag": "#G9QRGVRLP",
-   "name": "ᵛₛ✨ Kocis",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-07",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 188
-  },
-  {
    "tag": "#8VQPPLLPG",
    "name": "MajiinVeg",
    "th": 19,
@@ -241,14 +187,24 @@
    "donations": 184
   },
   {
-   "tag": "#VY2U8PYJ",
-   "name": "Galaxy",
+   "tag": "#G82QRC09Y",
+   "name": "ᵛₛ✨ Rikas",
    "th": 19,
-   "role": "admin",
-   "joined": "2026-12-06",
+   "role": "member",
+   "joined": "2026-12-08",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 60
+   "donations": 89
+  },
+  {
+   "tag": "#GQR98QQP8",
+   "name": "MasterLollerman",
+   "th": 19,
+   "role": "member",
+   "joined": "2026-12-08",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 88
   },
   {
    "tag": "#8V89JPJG",
@@ -291,16 +247,6 @@
    "donations": 0
   },
   {
-   "tag": "#P99C9GVY",
-   "name": "Young B",
-   "th": 18,
-   "role": "admin",
-   "joined": "2026-12-06",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 0
-  },
-  {
    "tag": "#R9YJPL2G0",
    "name": "Light Yagami",
    "th": 15,
@@ -311,16 +257,6 @@
    "donations": 0
   },
   {
-   "tag": "#9PJUL82RU",
-   "name": "Galaxy junior",
-   "th": 17,
-   "role": "admin",
-   "joined": "2026-12-06",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 0
-  },
-  {
    "tag": "#8RP2VLRVR",
    "name": "Kakashi Gaiden",
    "th": 15,
@@ -328,6 +264,26 @@
    "joined": "2026-12-03",
    "lastCwl": "",
    "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#P99C9GVY",
+   "name": "Young B",
+   "th": 18,
+   "role": "member",
+   "joined": "2026-12-06",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
+  },
+  {
+   "tag": "#9PJUL82RU",
+   "name": "Galaxy junior",
+   "th": 17,
+   "role": "member",
+   "joined": "2026-12-06",
+   "lastCwl": "",
+   "warPref": "out",
    "donations": 0
   },
   {
@@ -1013,20 +969,38 @@
      null
     ],
     "ᵛₛ✨ Rikas": [
-     null,
-     null
+     {
+      "s": 1,
+      "eth": 19
+     },
+     {
+      "s": 2,
+      "eth": 19
+     }
     ],
     "Svik86": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 2,
+      "eth": 19
+     }
     ],
     "Sputnik": [
      null,
      null
     ],
     "Young B": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 18
+     }
     ],
     "Vercingetorige": [
      null,
@@ -1045,11 +1019,20 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "Galaxy junior": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 18
+     },
+     {
+      "s": 3,
+      "eth": 18
+     }
     ],
     "MasterLollerman": [
      {
@@ -1076,8 +1059,14 @@
      null
     ],
     "Sasuke": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "ᵛₛ✨ClishonStenx": [
      {
@@ -1090,20 +1079,44 @@
      }
     ],
     "MajiinVeg": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "Mods": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "<LEONE>*73": [
-     null,
-     null
+     {
+      "s": 1,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 18
+     }
     ],
     "Galaxy": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "ᵛₛ✨ Kocis": [
      {
@@ -1124,7 +1137,10 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "crAnto10": [
      {
@@ -1155,8 +1171,14 @@
      null
     ],
     "Giady": [
-     null,
-     null
+     {
+      "s": 1,
+      "eth": 19
+     },
+     {
+      "s": 2,
+      "eth": 19
+     }
     ],
     "boloultra": [
      null,
