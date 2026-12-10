@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-09 18:15 UTC",
+  "updated": "2026-12-10 07:49 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -26,127 +26,120 @@
   },
   "moves": [
    {
-    "time": "2026-12-09T17:29:33.514Z",
+    "time": "2026-12-10T07:42:05.177Z",
     "type": "join",
-    "tag": "#GQR98QQP8",
-    "name": "MasterLollerman",
+    "tag": "#9LYL0QC",
+    "name": "Svik86",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-09T13:37:04.456Z",
+    "time": "2026-12-10T06:04:57.206Z",
     "type": "join",
+    "tag": "#22QGLRR8U",
+    "name": "ᵛₛ✨ClishonStenx",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-10T06:04:57.206Z",
+    "type": "join",
+    "tag": "#9U8LRQUY",
+    "name": "Aron",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-10T04:28:10.940Z",
+    "type": "join",
+    "tag": "#280V80URU",
+    "name": "leo",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-10T04:28:10.940Z",
+    "type": "join",
+    "tag": "#8U0099VY",
+    "name": "<LEONE>*73",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-10T04:28:10.940Z",
+    "type": "join",
+    "tag": "#Y9CRVQU9Y",
+    "name": "lello leo",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-09T23:57:00.668Z",
+    "type": "join",
+    "tag": "#G82QRC09Y",
+    "name": "ᵛₛ✨ Rikas",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-09T23:57:00.668Z",
+    "type": "leave",
+    "tag": "#VY2U8PYJ",
+    "name": "Galaxy",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-09T23:37:38.824Z",
+    "type": "leave",
+    "tag": "#9PJUL82RU",
+    "name": "Galaxy junior",
+    "townHallLevel": 17
+   },
+   {
+    "time": "2026-12-09T22:58:54.139Z",
+    "type": "leave",
     "tag": "#GLUGJ0UQP",
     "name": "aaaaa",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-09T13:17:37.558Z",
-    "type": "join",
-    "tag": "#2PL08PGQ2",
-    "name": "DaxIlmatto",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-09T12:58:14.667Z",
-    "type": "join",
-    "tag": "#2YLRPQJYU",
-    "name": "ᵛₛ✨ Mac",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-09T12:58:14.667Z",
-    "type": "join",
-    "tag": "#G9QRGVRLP",
-    "name": "ᵛₛ✨ Kocis",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-09T12:19:28.905Z",
-    "type": "join",
-    "tag": "#Q09UUGGPC",
-    "name": "Sasuke",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-09T08:26:48.200Z",
+    "time": "2026-12-09T22:39:31.271Z",
     "type": "leave",
-    "tag": "#8QRP0UU8G",
-    "name": "Puk",
+    "tag": "#G82QRC09Y",
+    "name": "ᵛₛ✨ Rikas",
     "townHallLevel": 19
    },
    {
-    "time": "2026-12-09T07:09:13.975Z",
+    "time": "2026-12-09T22:20:10.229Z",
     "type": "leave",
-    "tag": "#828UCPYLJ",
-    "name": "pachino1234",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-09T07:09:13.975Z",
-    "type": "leave",
-    "tag": "#JG8YQ2PG",
-    "name": "viruss",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-09T06:11:02.862Z",
-    "type": "leave",
-    "tag": "#G9QRGVRLP",
-    "name": "ᵛₛ✨ Kocis",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-09T05:51:37.139Z",
-    "type": "leave",
-    "tag": "#2YLRPQJYU",
-    "name": "ᵛₛ✨ Mac",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-09T02:57:02.587Z",
-    "type": "leave",
-    "tag": "#989JGRCGR",
-    "name": "boloultra",
+    "tag": "#9GLCVPL",
+    "name": "ᵛₛ✨ Andrea❤️",
     "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "09/12/26, 19:14",
-   "total": 1843,
+   "asOf": "10/12/26, 08:49",
+   "total": 2930,
    "by": {
-    "#2PL08PGQ2": 0,
-    "#2YLRPQJYU": 441,
-    "#Q09UUGGPC": 188,
-    "#GLUGJ0UQP": 0,
+    "#2YLRPQJYU": 663,
+    "#22QGLRR8U": 0,
     "#2U8V000L": 114,
-    "#G9QRGVRLP": 140,
-    "#VY2U8PYJ": 5,
-    "#Q0P2CG2PU": 413,
+    "#G9QRGVRLP": 328,
+    "#9LYL0QC": 0,
+    "#9U8LRQUY": 62,
+    "#Q0P2CG2PU": 589,
+    "#G82QRC09Y": 188,
+    "#280V80URU": 0,
     "#8VQPPLLPG": 184,
-    "#GQR98QQP8": 0,
+    "#8U0099VY": 0,
     "#8V89JPJG": 89,
     "#GRCGVQ0G": 212,
     "#9UGRGY0YJ": 0,
+    "#Y9CRVQU9Y": 124,
     "#YC90YGY9Y": 57,
     "#R9YJPL2G0": 0,
     "#8RP2VLRVR": 0,
+    "#P99C9GVY": 320,
     "#R9UCR9GPR": 0
    }
   },
   "demo": []
  },
  "players": [
-  {
-   "tag": "#2PL08PGQ2",
-   "name": "DaxIlmatto",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-09",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 0
-  },
   {
    "tag": "#2YLRPQJYU",
    "name": "ᵛₛ✨ Mac",
@@ -155,24 +148,14 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 441
+   "donations": 663
   },
   {
-   "tag": "#Q09UUGGPC",
-   "name": "Sasuke",
+   "tag": "#22QGLRR8U",
+   "name": "ᵛₛ✨ClishonStenx",
    "th": 19,
-   "role": "admin",
-   "joined": "2026-12-09",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 188
-  },
-  {
-   "tag": "#GLUGJ0UQP",
-   "name": "aaaaa",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-09",
+   "role": "coLeader",
+   "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
    "donations": 0
@@ -195,17 +178,27 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 140
+   "donations": 328
   },
   {
-   "tag": "#VY2U8PYJ",
-   "name": "Galaxy",
+   "tag": "#9LYL0QC",
+   "name": "Svik86",
    "th": 19,
-   "role": "admin",
-   "joined": "2026-12-08",
+   "role": "coLeader",
+   "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 5
+   "donations": 0
+  },
+  {
+   "tag": "#9U8LRQUY",
+   "name": "Aron",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 62
   },
   {
    "tag": "#Q0P2CG2PU",
@@ -215,7 +208,27 @@
    "joined": "2026-12-04",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 413
+   "donations": 589
+  },
+  {
+   "tag": "#G82QRC09Y",
+   "name": "ᵛₛ✨ Rikas",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 188
+  },
+  {
+   "tag": "#280V80URU",
+   "name": "leo",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
   },
   {
    "tag": "#8VQPPLLPG",
@@ -228,11 +241,11 @@
    "donations": 184
   },
   {
-   "tag": "#GQR98QQP8",
-   "name": "MasterLollerman",
+   "tag": "#8U0099VY",
+   "name": "<LEONE>*73",
    "th": 19,
    "role": "admin",
-   "joined": "2026-12-09",
+   "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
    "donations": 0
@@ -268,6 +281,16 @@
    "donations": 0
   },
   {
+   "tag": "#Y9CRVQU9Y",
+   "name": "lello leo",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 124
+  },
+  {
    "tag": "#YC90YGY9Y",
    "name": "Gall",
    "th": 17,
@@ -296,6 +319,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 0
+  },
+  {
+   "tag": "#P99C9GVY",
+   "name": "Young B",
+   "th": 18,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 320
   },
   {
    "tag": "#R9UCR9GPR",
@@ -1264,6 +1297,260 @@
     "ᵛₛ✨ DIANA": 6,
     "ᵛₛ✨ Andrea❤️": 19,
     "crAnto10": 15,
+    "Light Yagami": 15,
+    "lefleurdumal": 19,
+    "Gall": 17,
+    "Giady": 19,
+    "boloultra": 19
+   }
+  },
+  {
+   "id": "20261208T211833.000Z",
+   "label": "10/12",
+   "opponent": "WHÎŔLWİÑĎ",
+   "end": "2026-12-10",
+   "result": "",
+   "atk": {
+    "DaxIlmatto": [
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "willer": [
+     null,
+     null
+    ],
+    "ᵛₛ✨ Rikas": [
+     null,
+     null
+    ],
+    "Svik86": [
+     {
+      "s": 2,
+      "eth": 19
+     },
+     {
+      "s": 2,
+      "eth": 19
+     }
+    ],
+    "Sputnik": [
+     null,
+     null
+    ],
+    "Young B": [
+     {
+      "s": 2,
+      "eth": 18
+     },
+     {
+      "s": 2,
+      "eth": 18
+     }
+    ],
+    "Vercingetorige": [
+     null,
+     null
+    ],
+    "ishtarr": [
+     null,
+     null
+    ],
+    "arda": [
+     null,
+     null
+    ],
+    "viruss": [
+     null,
+     null
+    ],
+    "Galaxy junior": [
+     {
+      "s": 3,
+      "eth": 17
+     },
+     {
+      "s": 3,
+      "eth": 18
+     }
+    ],
+    "MasterLollerman": [
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "ᵛₛ✨ Mac": [
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 2,
+      "eth": 19
+     }
+    ],
+    "Kakashi Gaiden": [
+     null,
+     null
+    ],
+    "michele": [
+     null,
+     null
+    ],
+    "Sasuke": [
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "ᵛₛ✨ClishonStenx": [
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "MajiinVeg": [
+     null,
+     null
+    ],
+    "Mods": [
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "<LEONE>*73": [
+     {
+      "s": 1,
+      "eth": 19
+     },
+     null
+    ],
+    "Galaxy": [
+     {
+      "s": 1,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "ᵛₛ✨ Kocis": [
+     {
+      "s": 2,
+      "eth": 19
+     },
+     {
+      "s": 2,
+      "eth": 19
+     }
+    ],
+    "aaaaa": [
+     {
+      "s": 2,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "ᵛₛ✨ Andrea❤️": [
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 2,
+      "eth": 19
+     }
+    ],
+    "pachino1234": [
+     null,
+     null
+    ],
+    "Light Yagami": [
+     {
+      "s": 2,
+      "eth": 17
+     },
+     {
+      "s": 2,
+      "eth": 19
+     }
+    ],
+    "lefleurdumal": [
+     null,
+     null
+    ],
+    "Gall": [
+     null,
+     null
+    ],
+    "Giady": [
+     {
+      "s": 3,
+      "eth": 18
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
+    ],
+    "boloultra": [
+     null,
+     null
+    ]
+   },
+   "th": {
+    "DaxIlmatto": 19,
+    "willer": 19,
+    "ᵛₛ✨ Rikas": 19,
+    "Svik86": 19,
+    "Sputnik": 19,
+    "Young B": 18,
+    "Vercingetorige": 19,
+    "ishtarr": 19,
+    "arda": 19,
+    "viruss": 19,
+    "Galaxy junior": 17,
+    "MasterLollerman": 19,
+    "ᵛₛ✨ Mac": 19,
+    "Kakashi Gaiden": 15,
+    "michele": 19,
+    "Sasuke": 19,
+    "ᵛₛ✨ClishonStenx": 19,
+    "MajiinVeg": 19,
+    "Mods": 19,
+    "<LEONE>*73": 19,
+    "Galaxy": 19,
+    "ᵛₛ✨ Kocis": 19,
+    "aaaaa": 19,
+    "ᵛₛ✨ Andrea❤️": 19,
+    "pachino1234": 19,
     "Light Yagami": 15,
     "lefleurdumal": 19,
     "Gall": 17,
