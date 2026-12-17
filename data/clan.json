@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-17 18:54 UTC",
+  "updated": "2026-12-17 22:40 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,27 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-17T21:42:11.340Z",
+    "type": "leave",
+    "tag": "#2PL08PGQ2",
+    "name": "DaxIlmatto",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-17T20:32:22.609Z",
+    "type": "join",
+    "tag": "#2YLRPQJYU",
+    "name": "ᵛₛ✨ Mac",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-17T20:18:21.520Z",
+    "type": "leave",
+    "tag": "#2YLRPQJYU",
+    "name": "ᵛₛ✨ Mac",
+    "townHallLevel": 19
+   },
    {
     "time": "2026-12-17T18:25:32.586Z",
     "type": "leave",
@@ -87,65 +108,43 @@
     "tag": "#2PL08PGQ2",
     "name": "DaxIlmatto",
     "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-14T16:34:20.156Z",
-    "type": "join",
-    "tag": "#PGCQ8RQLG",
-    "name": "babbo 2",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-14T13:56:58.393Z",
-    "type": "join",
-    "tag": "#LLURLRQ2",
-    "name": "Gabbo",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-14T11:58:57.116Z",
-    "type": "leave",
-    "tag": "#P99C9GVY",
-    "name": "Young B",
-    "townHallLevel": 18
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "17/12/26, 19:54",
-   "total": 43488,
+   "asOf": "17/12/26, 23:40",
+   "total": 40462,
    "by": {
-    "#2PL08PGQ2": 62,
     "#JG8YQ2PG": 422,
     "#989JGRCGR": 1024,
     "#828UCPYLJ": 128,
-    "#2YLRPQJYU": 3885,
+    "#2YLRPQJYU": 0,
     "#2PLGY0LUQ": 697,
-    "#Y9PY9J9RL": 2958,
-    "#L0PVQPVG8": 2999,
+    "#Y9PY9J9RL": 3050,
+    "#L0PVQPVG8": 3277,
     "#QGY82J8YU": 399,
-    "#9LYL0QC": 721,
+    "#9LYL0QC": 933,
     "#PR2CJQJG9": 952,
     "#9GLCVPL": 1109,
     "#22QGLRR8U": 2571,
     "#9U8LRQUY": 30,
-    "#LLURLRQ2": 778,
-    "#G9QRGVRLP": 4376,
+    "#G9QRGVRLP": 4469,
     "#JG9U2CJC": 250,
+    "#LLURLRQ2": 778,
     "#LJVVC8PQ2": 2450,
     "#LUPCPVR20": 2108,
-    "#8U0099VY": 4696,
+    "#8U0099VY": 4756,
     "#Q0P2CG2PU": 997,
     "#LVJJVULP9": 242,
     "#280V80URU": 1946,
     "#RUG2QQ22": 661,
-    "#8VQPPLLPG": 524,
+    "#8VQPPLLPG": 646,
     "#YGLRCCJQ8": 1113,
     "#9UGRGY0YJ": 0,
     "#Y9CRVQU9Y": 2469,
     "#8GUP8VP88": 571,
     "#8V89JPJG": 247,
-    "#QLJLV2CYQ": 1293,
+    "#QLJLV2CYQ": 1357,
     "#PGCQ8RQLG": 59,
     "#Q0PCUL8R": 693,
     "#YC90YGY9Y": 57,
@@ -156,16 +155,6 @@
   "demo": []
  },
  "players": [
-  {
-   "tag": "#2PL08PGQ2",
-   "name": "DaxIlmatto",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-14",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 62
-  },
   {
    "tag": "#JG8YQ2PG",
    "name": "viruss",
@@ -204,7 +193,7 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 3885
+   "donations": 0
   },
   {
    "tag": "#2PLGY0LUQ",
@@ -224,7 +213,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2958
+   "donations": 3050
   },
   {
    "tag": "#L0PVQPVG8",
@@ -234,7 +223,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2999
+   "donations": 3277
   },
   {
    "tag": "#QGY82J8YU",
@@ -254,7 +243,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 721
+   "donations": 933
   },
   {
    "tag": "#PR2CJQJG9",
@@ -297,16 +286,6 @@
    "donations": 30
   },
   {
-   "tag": "#LLURLRQ2",
-   "name": "Gabbo",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-14",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 778
-  },
-  {
    "tag": "#G9QRGVRLP",
    "name": "ᵛₛ✨ Kocis",
    "th": 19,
@@ -314,7 +293,7 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 4376
+   "donations": 4469
   },
   {
    "tag": "#JG9U2CJC",
@@ -325,6 +304,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 250
+  },
+  {
+   "tag": "#LLURLRQ2",
+   "name": "Gabbo",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-14",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 778
   },
   {
    "tag": "#LJVVC8PQ2",
@@ -354,7 +343,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 4696
+   "donations": 4756
   },
   {
    "tag": "#Q0P2CG2PU",
@@ -404,7 +393,7 @@
    "joined": "2026-12-04",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 524
+   "donations": 646
   },
   {
    "tag": "#YGLRCCJQ8",
@@ -464,7 +453,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1293
+   "donations": 1357
   },
   {
    "tag": "#PGCQ8RQLG",
