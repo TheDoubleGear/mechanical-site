@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-17 00:44 UTC",
+  "updated": "2026-12-17 06:52 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,8 +112,8 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "17/12/26, 01:44",
-   "total": 37887,
+   "asOf": "17/12/26, 07:52",
+   "total": 38163,
    "by": {
     "#2PL08PGQ2": 62,
     "#989JGRCGR": 964,
@@ -124,13 +124,13 @@
     "#Y9PY9J9RL": 2654,
     "#L0PVQPVG8": 2445,
     "#QGY82J8YU": 318,
-    "#9LYL0QC": 407,
+    "#9LYL0QC": 499,
     "#PR2CJQJG9": 858,
     "#9GLCVPL": 1109,
-    "#22QGLRR8U": 2323,
+    "#22QGLRR8U": 2413,
     "#9U8LRQUY": 30,
-    "#LLURLRQ2": 686,
     "#JG9U2CJC": 250,
+    "#LLURLRQ2": 686,
     "#LJVVC8PQ2": 2215,
     "#G9QRGVRLP": 3567,
     "#LUPCPVR20": 1799,
@@ -144,11 +144,11 @@
     "#8VQPPLLPG": 441,
     "#9UGRGY0YJ": 0,
     "#Y9CRVQU9Y": 2278,
-    "#8GUP8VP88": 445,
-    "#QLJLV2CYQ": 404,
-    "#Q0PCUL8R": 599,
-    "#PGCQ8RQLG": 0,
     "#8V89JPJG": 247,
+    "#8GUP8VP88": 445,
+    "#Q0PCUL8R": 693,
+    "#PGCQ8RQLG": 0,
+    "#QLJLV2CYQ": 404,
     "#YC90YGY9Y": 57,
     "#20Y0QJR2": 1,
     "#R9UCR9GPR": 0
@@ -255,7 +255,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 407
+   "donations": 499
   },
   {
    "tag": "#PR2CJQJG9",
@@ -285,7 +285,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2323
+   "donations": 2413
   },
   {
    "tag": "#9U8LRQUY",
@@ -298,16 +298,6 @@
    "donations": 30
   },
   {
-   "tag": "#LLURLRQ2",
-   "name": "Gabbo",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-14",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 686
-  },
-  {
    "tag": "#JG9U2CJC",
    "name": "fedisbam",
    "th": 19,
@@ -316,6 +306,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 250
+  },
+  {
+   "tag": "#LLURLRQ2",
+   "name": "Gabbo",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-14",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 686
   },
   {
    "tag": "#LJVVC8PQ2",
@@ -448,6 +448,16 @@
    "donations": 2278
   },
   {
+   "tag": "#8V89JPJG",
+   "name": "willer",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-11-28",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 247
+  },
+  {
    "tag": "#8GUP8VP88",
    "name": "ᵛₛ✨Gerlando",
    "th": 19,
@@ -458,16 +468,6 @@
    "donations": 445
   },
   {
-   "tag": "#QLJLV2CYQ",
-   "name": "lando",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 404
-  },
-  {
    "tag": "#Q0PCUL8R",
    "name": "Kakashi Hatake",
    "th": 19,
@@ -475,7 +475,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 599
+   "donations": 693
   },
   {
    "tag": "#PGCQ8RQLG",
@@ -488,14 +488,14 @@
    "donations": 0
   },
   {
-   "tag": "#8V89JPJG",
-   "name": "willer",
+   "tag": "#QLJLV2CYQ",
+   "name": "lando",
    "th": 19,
    "role": "admin",
-   "joined": "2026-11-28",
+   "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 247
+   "donations": 404
   },
   {
    "tag": "#YC90YGY9Y",
@@ -2472,7 +2472,10 @@
      null
     ],
     "willer": [
-     null,
+     {
+      "s": 2,
+      "eth": 19
+     },
      null
     ],
     "NOT PEKUS": [
@@ -2483,7 +2486,10 @@
      null
     ],
     "Svik86": [
-     null,
+     {
+      "s": 3,
+      "eth": 19
+     },
      null
     ],
     "Kakashi Hatake": [
@@ -2555,7 +2561,10 @@
      }
     ],
     "michele": [
-     null,
+     {
+      "s": 3,
+      "eth": 19
+     },
      null
     ],
     "ᵛₛ✨ClishonStenx": [
@@ -2595,7 +2604,10 @@
      null
     ],
     "babbo 2": [
-     null,
+     {
+      "s": 3,
+      "eth": 19
+     },
      null
     ],
     "invisibile": [
