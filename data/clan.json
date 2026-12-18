@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-17 22:40 UTC",
+  "updated": "2026-12-18 01:56 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,16 +112,16 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "17/12/26, 23:40",
-   "total": 40462,
+   "asOf": "18/12/26, 02:56",
+   "total": 40770,
    "by": {
     "#JG8YQ2PG": 422,
-    "#989JGRCGR": 1024,
+    "#989JGRCGR": 1178,
     "#828UCPYLJ": 128,
     "#2YLRPQJYU": 0,
     "#2PLGY0LUQ": 697,
-    "#Y9PY9J9RL": 3050,
-    "#L0PVQPVG8": 3277,
+    "#Y9PY9J9RL": 3144,
+    "#L0PVQPVG8": 3337,
     "#QGY82J8YU": 399,
     "#9LYL0QC": 933,
     "#PR2CJQJG9": 952,
@@ -173,7 +173,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1024
+   "donations": 1178
   },
   {
    "tag": "#828UCPYLJ",
@@ -213,7 +213,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 3050
+   "donations": 3144
   },
   {
    "tag": "#L0PVQPVG8",
@@ -223,7 +223,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 3277
+   "donations": 3337
   },
   {
    "tag": "#QGY82J8YU",
