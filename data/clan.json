@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-18 01:56 UTC",
+  "updated": "2026-12-18 07:51 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,33 +112,33 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "18/12/26, 02:56",
-   "total": 40770,
+   "asOf": "18/12/26, 08:51",
+   "total": 41232,
    "by": {
     "#JG8YQ2PG": 422,
     "#989JGRCGR": 1178,
     "#828UCPYLJ": 128,
     "#2YLRPQJYU": 0,
-    "#2PLGY0LUQ": 697,
+    "#2PLGY0LUQ": 757,
     "#Y9PY9J9RL": 3144,
     "#L0PVQPVG8": 3337,
     "#QGY82J8YU": 399,
     "#9LYL0QC": 933,
     "#PR2CJQJG9": 952,
-    "#9GLCVPL": 1109,
-    "#22QGLRR8U": 2571,
+    "#22QGLRR8U": 2631,
+    "#9GLCVPL": 1203,
     "#9U8LRQUY": 30,
-    "#G9QRGVRLP": 4469,
     "#JG9U2CJC": 250,
     "#LLURLRQ2": 778,
+    "#G9QRGVRLP": 4529,
     "#LJVVC8PQ2": 2450,
     "#LUPCPVR20": 2108,
-    "#8U0099VY": 4756,
+    "#8U0099VY": 4850,
     "#Q0P2CG2PU": 997,
     "#LVJJVULP9": 242,
     "#280V80URU": 1946,
     "#RUG2QQ22": 661,
-    "#8VQPPLLPG": 646,
+    "#8VQPPLLPG": 740,
     "#YGLRCCJQ8": 1113,
     "#9UGRGY0YJ": 0,
     "#Y9CRVQU9Y": 2469,
@@ -203,7 +203,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 697
+   "donations": 757
   },
   {
    "tag": "#Y9PY9J9RL",
@@ -256,16 +256,6 @@
    "donations": 952
   },
   {
-   "tag": "#9GLCVPL",
-   "name": "ᵛₛ✨ Andrea❤️",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 1109
-  },
-  {
    "tag": "#22QGLRR8U",
    "name": "ᵛₛ✨ClishonStenx",
    "th": 19,
@@ -273,7 +263,17 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2571
+   "donations": 2631
+  },
+  {
+   "tag": "#9GLCVPL",
+   "name": "ᵛₛ✨ Andrea❤️",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 1203
   },
   {
    "tag": "#9U8LRQUY",
@@ -284,16 +284,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 30
-  },
-  {
-   "tag": "#G9QRGVRLP",
-   "name": "ᵛₛ✨ Kocis",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-07",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 4469
   },
   {
    "tag": "#JG9U2CJC",
@@ -314,6 +304,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 778
+  },
+  {
+   "tag": "#G9QRGVRLP",
+   "name": "ᵛₛ✨ Kocis",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-12-07",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 4529
   },
   {
    "tag": "#LJVVC8PQ2",
@@ -343,7 +343,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 4756
+   "donations": 4850
   },
   {
    "tag": "#Q0P2CG2PU",
@@ -393,7 +393,7 @@
    "joined": "2026-12-04",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 646
+   "donations": 740
   },
   {
    "tag": "#YGLRCCJQ8",
@@ -3012,6 +3012,13 @@
     "lefleurdumal": 0,
     "lando": 0,
     "ᵛₛ✨ DIANA": 0
+   }
+  },
+  {
+   "id": "20261218T070000.000Z",
+   "label": "18/12",
+   "att": {
+    "leo": 1
    }
   }
  ],
