@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-19 14:27 UTC",
+  "updated": "2026-12-19 18:41 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,40 +112,40 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "19/12/26, 15:27",
-   "total": 49838,
+   "asOf": "19/12/26, 19:41",
+   "total": 48948,
    "by": {
     "#2PL08PGQ2": 0,
     "#JG8YQ2PG": 500,
-    "#989JGRCGR": 1470,
+    "#989JGRCGR": 1534,
     "#828UCPYLJ": 128,
-    "#2YLRPQJYU": 566,
+    "#2YLRPQJYU": 764,
     "#2PLGY0LUQ": 757,
     "#Y9PY9J9RL": 3418,
     "#L0PVQPVG8": 3859,
     "#PR2CJQJG9": 1214,
     "#QGY82J8YU": 491,
-    "#9LYL0QC": 1165,
-    "#22QGLRR8U": 2736,
-    "#9GLCVPL": 1357,
+    "#9LYL0QC": 1259,
+    "#9GLCVPL": 1545,
+    "#22QGLRR8U": 0,
     "#9U8LRQUY": 174,
     "#JG9U2CJC": 41,
-    "#G9QRGVRLP": 5681,
+    "#G9QRGVRLP": 5827,
     "#LJVVC8PQ2": 2882,
     "#LLURLRQ2": 996,
-    "#LUPCPVR20": 2108,
-    "#8U0099VY": 6398,
-    "#Q0P2CG2PU": 997,
+    "#LUPCPVR20": 2196,
+    "#8U0099VY": 6732,
+    "#Q0P2CG2PU": 1054,
     "#LVJJVULP9": 427,
     "#VY2U8PYJ": 188,
-    "#280V80URU": 2486,
+    "#280V80URU": 2704,
     "#8VQPPLLPG": 740,
-    "#RUG2QQ22": 946,
-    "#YGLRCCJQ8": 1287,
+    "#RUG2QQ22": 1064,
+    "#YGLRCCJQ8": 1346,
     "#9UGRGY0YJ": 0,
-    "#Y9CRVQU9Y": 3097,
-    "#8GUP8VP88": 571,
-    "#QLJLV2CYQ": 1857,
+    "#Y9CRVQU9Y": 3225,
+    "#QLJLV2CYQ": 1923,
+    "#8GUP8VP88": 659,
     "#Q0PCUL8R": 693,
     "#8V89JPJG": 247,
     "#PGCQ8RQLG": 121,
@@ -187,7 +187,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1470
+   "donations": 1534
   },
   {
    "tag": "#828UCPYLJ",
@@ -207,7 +207,7 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 566
+   "donations": 764
   },
   {
    "tag": "#2PLGY0LUQ",
@@ -267,17 +267,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1165
-  },
-  {
-   "tag": "#22QGLRR8U",
-   "name": "ᵛₛ✨ClishonStenx",
-   "th": 19,
-   "role": "leader",
-   "joined": "2026-12-10",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 2736
+   "donations": 1259
   },
   {
    "tag": "#9GLCVPL",
@@ -287,7 +277,17 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1357
+   "donations": 1545
+  },
+  {
+   "tag": "#22QGLRR8U",
+   "name": "ᵛₛ✨ClishonStenx",
+   "th": 19,
+   "role": "leader",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
   },
   {
    "tag": "#9U8LRQUY",
@@ -317,7 +317,7 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 5681
+   "donations": 5827
   },
   {
    "tag": "#LJVVC8PQ2",
@@ -347,7 +347,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2108
+   "donations": 2196
   },
   {
    "tag": "#8U0099VY",
@@ -357,7 +357,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 6398
+   "donations": 6732
   },
   {
    "tag": "#Q0P2CG2PU",
@@ -367,7 +367,7 @@
    "joined": "2026-12-04",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 997
+   "donations": 1054
   },
   {
    "tag": "#LVJJVULP9",
@@ -397,7 +397,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2486
+   "donations": 2704
   },
   {
    "tag": "#8VQPPLLPG",
@@ -417,7 +417,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "out",
-   "donations": 946
+   "donations": 1064
   },
   {
    "tag": "#YGLRCCJQ8",
@@ -427,7 +427,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "out",
-   "donations": 1287
+   "donations": 1346
   },
   {
    "tag": "#9UGRGY0YJ",
@@ -447,17 +447,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 3097
-  },
-  {
-   "tag": "#8GUP8VP88",
-   "name": "ᵛₛ✨Gerlando",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 571
+   "donations": 3225
   },
   {
    "tag": "#QLJLV2CYQ",
@@ -467,7 +457,17 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1857
+   "donations": 1923
+  },
+  {
+   "tag": "#8GUP8VP88",
+   "name": "ᵛₛ✨Gerlando",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 659
   },
   {
    "tag": "#Q0PCUL8R",
@@ -2815,7 +2815,7 @@
    "label": "19/12",
    "opponent": "Unite2fight",
    "end": "2026-12-19",
-   "result": "",
+   "result": "persa",
    "atk": {
     "DaxIlmatto": [
      {
@@ -2838,8 +2838,12 @@
      }
     ],
     "willer": [
-     null,
-     null
+     {
+      "st": "miss"
+     },
+     {
+      "st": "miss"
+     }
     ],
     "NOT PEKUS": [
      {
@@ -2862,8 +2866,12 @@
      }
     ],
     "Kakashi Hatake": [
-     null,
-     null
+     {
+      "st": "miss"
+     },
+     {
+      "st": "miss"
+     }
     ],
     "Caronte": [
      {
@@ -2930,7 +2938,10 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "ᵛₛ✨ Mac": [
      {
@@ -2963,8 +2974,14 @@
      }
     ],
     "ᵛₛ✨Gerlando": [
-     null,
-     null
+     {
+      "s": 3,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "Gabbo": [
      {
@@ -2991,7 +3008,10 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 2,
+      "eth": 19
+     }
     ],
     "<LEONE>*73": [
      {
@@ -3018,7 +3038,10 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 1,
+      "eth": 19
+     }
     ],
     "ᵛₛ✨ Kocis": [
      {
@@ -3071,15 +3094,24 @@
      }
     ],
     "Giady": [
-     null,
-     null
+     {
+      "s": 2,
+      "eth": 19
+     },
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "boloultra": [
      {
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 1,
+      "eth": 19
+     }
     ]
    },
    "th": {
@@ -3369,7 +3401,7 @@
    "att": {
     "lando": 6,
     "ax": 6,
-    "NOT PEKUS": 1,
+    "NOT PEKUS": 6,
     "Svik86": 6,
     "Kakashi Hatake": 6,
     "Young B": 2,
@@ -3380,6 +3412,7 @@
     "Aron": 6,
     "ᵛₛ✨ Mac": 6,
     "michele": 6,
+    "ᵛₛ✨ClishonStenx": 6,
     "Gabbo": 6,
     "MajiinVeg": 6,
     "<LEONE>*73": 6,
