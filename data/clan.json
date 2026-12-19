@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-18 23:00 UTC",
+  "updated": "2026-12-19 02:27 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,8 +112,8 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "19/12/26, 00:00",
-   "total": 46961,
+   "asOf": "19/12/26, 03:27",
+   "total": 47055,
    "by": {
     "#2PL08PGQ2": 0,
     "#JG8YQ2PG": 500,
@@ -129,9 +129,9 @@
     "#9LYL0QC": 997,
     "#22QGLRR8U": 2736,
     "#9GLCVPL": 1357,
+    "#9U8LRQUY": 174,
     "#JG9U2CJC": 0,
     "#LJVVC8PQ2": 2882,
-    "#9U8LRQUY": 80,
     "#LLURLRQ2": 996,
     "#G9QRGVRLP": 5201,
     "#LUPCPVR20": 2108,
@@ -301,6 +301,16 @@
    "donations": 1357
   },
   {
+   "tag": "#9U8LRQUY",
+   "name": "Aron",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 174
+  },
+  {
    "tag": "#JG9U2CJC",
    "name": "fedisbam",
    "th": 19,
@@ -319,16 +329,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 2882
-  },
-  {
-   "tag": "#9U8LRQUY",
-   "name": "Aron",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-10",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 80
   },
   {
    "tag": "#LLURLRQ2",
@@ -2857,7 +2857,10 @@
      null
     ],
     "Svik86": [
-     null,
+     {
+      "s": 3,
+      "eth": 19
+     },
      null
     ],
     "Kakashi Hatake": [
@@ -2886,7 +2889,10 @@
      null
     ],
     "ishtarr": [
-     null,
+     {
+      "s": 2,
+      "eth": 19
+     },
      null
     ],
     "fedisbam": [
@@ -2907,7 +2913,10 @@
      }
     ],
     "Aron": [
-     null,
+     {
+      "s": 3,
+      "eth": 19
+     },
      null
     ],
     "ᵛₛ✨ Mac": [
@@ -2932,7 +2941,10 @@
       "s": 2,
       "eth": 19
      },
-     null
+     {
+      "s": 2,
+      "eth": 19
+     }
     ],
     "ᵛₛ✨Gerlando": [
      null,
