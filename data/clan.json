@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-19 21:53 UTC",
+  "updated": "2026-12-20 00:29 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,8 +112,8 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "19/12/26, 22:53",
-   "total": 49706,
+   "asOf": "20/12/26, 01:29",
+   "total": 49766,
    "by": {
     "#2PL08PGQ2": 4,
     "#JG8YQ2PG": 500,
@@ -123,10 +123,10 @@
     "#2PLGY0LUQ": 768,
     "#Y9PY9J9RL": 3418,
     "#L0PVQPVG8": 3859,
-    "#PR2CJQJG9": 1214,
     "#QGY82J8YU": 491,
+    "#PR2CJQJG9": 1214,
     "#9LYL0QC": 1259,
-    "#9GLCVPL": 1699,
+    "#9GLCVPL": 1759,
     "#22QGLRR8U": 1,
     "#9U8LRQUY": 174,
     "#JG9U2CJC": 41,
@@ -240,16 +240,6 @@
    "donations": 3859
   },
   {
-   "tag": "#PR2CJQJG9",
-   "name": "michele",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 1214
-  },
-  {
    "tag": "#QGY82J8YU",
    "name": "ishtarr",
    "th": 19,
@@ -258,6 +248,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 491
+  },
+  {
+   "tag": "#PR2CJQJG9",
+   "name": "michele",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 1214
   },
   {
    "tag": "#9LYL0QC",
@@ -277,7 +277,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1699
+   "donations": 1759
   },
   {
    "tag": "#22QGLRR8U",
