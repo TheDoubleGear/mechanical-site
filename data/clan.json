@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-20 00:29 UTC",
+  "updated": "2026-12-20 05:33 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,27 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-20T02:08:39.281Z",
+    "type": "leave",
+    "tag": "#9PJUL82RU",
+    "name": "Galaxy junior",
+    "townHallLevel": 17
+   },
+   {
+    "time": "2026-12-20T02:08:39.281Z",
+    "type": "leave",
+    "tag": "#P99C9GVY",
+    "name": "Young B",
+    "townHallLevel": 18
+   },
+   {
+    "time": "2026-12-20T01:43:36.559Z",
+    "type": "leave",
+    "tag": "#VY2U8PYJ",
+    "name": "Galaxy",
+    "townHallLevel": 19
+   },
    {
     "time": "2026-12-19T13:36:49.605Z",
     "type": "leave",
@@ -87,33 +108,12 @@
     "tag": "#2PL08PGQ2",
     "name": "DaxIlmatto",
     "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-17T20:32:22.609Z",
-    "type": "join",
-    "tag": "#2YLRPQJYU",
-    "name": "ᵛₛ✨ Mac",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-17T20:18:21.520Z",
-    "type": "leave",
-    "tag": "#2YLRPQJYU",
-    "name": "ᵛₛ✨ Mac",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-17T18:25:32.586Z",
-    "type": "leave",
-    "tag": "#GRCGVQ0G",
-    "name": "arda",
-    "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "20/12/26, 01:29",
-   "total": 49766,
+   "asOf": "20/12/26, 06:33",
+   "total": 49456,
    "by": {
     "#2PL08PGQ2": 4,
     "#JG8YQ2PG": 500,
@@ -129,7 +129,7 @@
     "#9GLCVPL": 1759,
     "#22QGLRR8U": 1,
     "#9U8LRQUY": 174,
-    "#JG9U2CJC": 41,
+    "#JG9U2CJC": 101,
     "#G9QRGVRLP": 5896,
     "#LJVVC8PQ2": 2882,
     "#LLURLRQ2": 996,
@@ -137,7 +137,6 @@
     "#8U0099VY": 6732,
     "#Q0P2CG2PU": 1054,
     "#LVJJVULP9": 427,
-    "#VY2U8PYJ": 188,
     "#280V80URU": 2704,
     "#8VQPPLLPG": 834,
     "#RUG2QQ22": 1128,
@@ -150,9 +149,7 @@
     "#8V89JPJG": 247,
     "#PGCQ8RQLG": 121,
     "#YC90YGY9Y": 57,
-    "#9PJUL82RU": 0,
     "#20Y0QJR2": 1,
-    "#P99C9GVY": 182,
     "#R9UCR9GPR": 0
    }
   },
@@ -307,7 +304,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 41
+   "donations": 101
   },
   {
    "tag": "#G9QRGVRLP",
@@ -378,16 +375,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 427
-  },
-  {
-   "tag": "#VY2U8PYJ",
-   "name": "Galaxy",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-18",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 188
   },
   {
    "tag": "#280V80URU",
@@ -510,16 +497,6 @@
    "donations": 57
   },
   {
-   "tag": "#9PJUL82RU",
-   "name": "Galaxy junior",
-   "th": 17,
-   "role": "admin",
-   "joined": "2026-12-18",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 0
-  },
-  {
    "tag": "#20Y0QJR2",
    "name": "Andrea",
    "th": 18,
@@ -528,16 +505,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 1
-  },
-  {
-   "tag": "#P99C9GVY",
-   "name": "Young B",
-   "th": 18,
-   "role": "admin",
-   "joined": "2026-12-18",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 182
   },
   {
    "tag": "#R9UCR9GPR",
@@ -3404,11 +3371,12 @@
     "NOT PEKUS": 6,
     "Svik86": 6,
     "Kakashi Hatake": 6,
-    "Young B": 2,
+    "Young B": 6,
     "RUSTA®️": 4,
     "ishtarr": 6,
     "fedisbam": 6,
     "viruss": 6,
+    "Galaxy junior": 6,
     "Aron": 6,
     "ᵛₛ✨ Mac": 6,
     "michele": 6,
@@ -3416,6 +3384,7 @@
     "Gabbo": 6,
     "MajiinVeg": 6,
     "<LEONE>*73": 6,
+    "Galaxy": 6,
     "babbo 2": 3,
     "invisibile": 6,
     "ᵛₛ✨ Kocis": 6,
