@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-20 23:47 UTC",
+  "updated": "2026-12-21 04:00 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,7 +112,7 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "21/12/26, 00:47",
+   "asOf": "21/12/26, 05:00",
    "total": 47539,
    "by": {
     "#2PL08PGQ2": 140,
@@ -3209,7 +3209,10 @@
       "s": 2,
       "eth": 19
      },
-     null
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "MajiinVeg": [
      {
