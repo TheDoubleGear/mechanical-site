@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-21 21:14 UTC",
+  "updated": "2026-12-22 02:48 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,37 +112,37 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "21/12/26, 22:14",
-   "total": 49414,
+   "asOf": "22/12/26, 03:48",
+   "total": 50012,
    "by": {
-    "#JG8YQ2PG": 752,
+    "#2PL08PGQ2": 365,
+    "#989JGRCGR": 1658,
     "#828UCPYLJ": 190,
+    "#JG8YQ2PG": 752,
     "#QGY82J8YU": 496,
-    "#2PL08PGQ2": 143,
     "#Y9PY9J9RL": 4160,
     "#L0PVQPVG8": 4325,
-    "#989JGRCGR": 1534,
     "#LVJJVULP9": 649,
+    "#PR2CJQJG9": 0,
     "#22QGLRR8U": 686,
-    "#9GLCVPL": 506,
+    "#9GLCVPL": 570,
     "#JG9U2CJC": 165,
+    "#9U8LRQUY": 399,
     "#2YLRPQJYU": 2009,
+    "#LLURLRQ2": 1150,
+    "#2PLGY0LUQ": 903,
     "#LUPCPVR20": 1029,
     "#LJVVC8PQ2": 17,
-    "#2PLGY0LUQ": 903,
-    "#9U8LRQUY": 399,
-    "#PR2CJQJG9": 0,
     "#9LYL0QC": 1443,
-    "#LLURLRQ2": 1150,
-    "#G9QRGVRLP": 6490,
+    "#G9QRGVRLP": 6584,
     "#280V80URU": 3206,
     "#Q0P2CG2PU": 673,
-    "#Y9CRVQU9Y": 3727,
     "#RUG2QQ22": 601,
+    "#Y9CRVQU9Y": 3727,
     "#QLJLV2CYQ": 2109,
-    "#YGLRCCJQ8": 1509,
     "#8VQPPLLPG": 1116,
-    "#8U0099VY": 8315,
+    "#YGLRCCJQ8": 1509,
+    "#8U0099VY": 8409,
     "#PGCQ8RQLG": 262,
     "#9UGRGY0YJ": 0,
     "#8GUP8VP88": 0,
@@ -156,14 +156,24 @@
  },
  "players": [
   {
-   "tag": "#JG8YQ2PG",
-   "name": "viruss",
+   "tag": "#2PL08PGQ2",
+   "name": "DaxIlmatto",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-18",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 365
+  },
+  {
+   "tag": "#989JGRCGR",
+   "name": "boloultra",
    "th": 19,
    "role": "admin",
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 752
+   "donations": 1658
   },
   {
    "tag": "#828UCPYLJ",
@@ -176,6 +186,16 @@
    "donations": 190
   },
   {
+   "tag": "#JG8YQ2PG",
+   "name": "viruss",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 752
+  },
+  {
    "tag": "#QGY82J8YU",
    "name": "ishtarr",
    "th": 19,
@@ -184,16 +204,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 496
-  },
-  {
-   "tag": "#2PL08PGQ2",
-   "name": "DaxIlmatto",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-18",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 143
   },
   {
    "tag": "#Y9PY9J9RL",
@@ -216,16 +226,6 @@
    "donations": 4325
   },
   {
-   "tag": "#989JGRCGR",
-   "name": "boloultra",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 1534
-  },
-  {
    "tag": "#LVJJVULP9",
    "name": "ninja di Bari",
    "th": 19,
@@ -234,6 +234,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 649
+  },
+  {
+   "tag": "#PR2CJQJG9",
+   "name": "michele",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 0
   },
   {
    "tag": "#22QGLRR8U",
@@ -253,7 +263,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 506
+   "donations": 570
   },
   {
    "tag": "#JG9U2CJC",
@@ -266,6 +276,16 @@
    "donations": 165
   },
   {
+   "tag": "#9U8LRQUY",
+   "name": "Aron",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 399
+  },
+  {
    "tag": "#2YLRPQJYU",
    "name": "ᵛₛ✨ Mac",
    "th": 19,
@@ -274,6 +294,26 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 2009
+  },
+  {
+   "tag": "#LLURLRQ2",
+   "name": "Gabbo",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-14",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 1150
+  },
+  {
+   "tag": "#2PLGY0LUQ",
+   "name": "RUSTA®️",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 903
   },
   {
    "tag": "#LUPCPVR20",
@@ -296,36 +336,6 @@
    "donations": 17
   },
   {
-   "tag": "#2PLGY0LUQ",
-   "name": "RUSTA®️",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 903
-  },
-  {
-   "tag": "#9U8LRQUY",
-   "name": "Aron",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-10",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 399
-  },
-  {
-   "tag": "#PR2CJQJG9",
-   "name": "michele",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 0
-  },
-  {
    "tag": "#9LYL0QC",
    "name": "Svik86",
    "th": 19,
@@ -336,16 +346,6 @@
    "donations": 1443
   },
   {
-   "tag": "#LLURLRQ2",
-   "name": "Gabbo",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-14",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 1150
-  },
-  {
    "tag": "#G9QRGVRLP",
    "name": "ᵛₛ✨ Kocis",
    "th": 19,
@@ -353,7 +353,7 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 6490
+   "donations": 6584
   },
   {
    "tag": "#280V80URU",
@@ -376,16 +376,6 @@
    "donations": 673
   },
   {
-   "tag": "#Y9CRVQU9Y",
-   "name": "lello leo",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-10",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 3727
-  },
-  {
    "tag": "#RUG2QQ22",
    "name": "ax",
    "th": 19,
@@ -394,6 +384,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 601
+  },
+  {
+   "tag": "#Y9CRVQU9Y",
+   "name": "lello leo",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 3727
   },
   {
    "tag": "#QLJLV2CYQ",
@@ -406,16 +406,6 @@
    "donations": 2109
   },
   {
-   "tag": "#YGLRCCJQ8",
-   "name": "NOT PEKUS",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 1509
-  },
-  {
    "tag": "#8VQPPLLPG",
    "name": "MajiinVeg",
    "th": 19,
@@ -426,6 +416,16 @@
    "donations": 1116
   },
   {
+   "tag": "#YGLRCCJQ8",
+   "name": "NOT PEKUS",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "out",
+   "donations": 1509
+  },
+  {
    "tag": "#8U0099VY",
    "name": "<LEONE>*73",
    "th": 19,
@@ -433,7 +433,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 8315
+   "donations": 8409
   },
   {
    "tag": "#PGCQ8RQLG",
@@ -3666,7 +3666,43 @@
   {
    "id": "2026-12",
    "label": "Giochi di dicembre",
-   "pts": {}
+   "pts": {
+    "DaxIlmatto": 0,
+    "boloultra": 0,
+    "pachino1234": 0,
+    "viruss": 0,
+    "ishtarr": 0,
+    "Caronte": 0,
+    "CONAN": 0,
+    "ninja di Bari": 0,
+    "michele": 0,
+    "ᵛₛ✨ClishonStenx": 0,
+    "ᵛₛ✨ Andrea❤️": 0,
+    "fedisbam": 0,
+    "Aron": 0,
+    "ᵛₛ✨ Mac": 0,
+    "Gabbo": 0,
+    "RUSTA®️": 0,
+    "ᵛₛ✨ Scarab": 0,
+    "invisibile": 0,
+    "Svik86": 0,
+    "ᵛₛ✨ Kocis": 0,
+    "leo": 0,
+    "Giady": 0,
+    "ax": 0,
+    "lello leo": 0,
+    "lando": 0,
+    "MajiinVeg": 0,
+    "NOT PEKUS": 0,
+    "<LEONE>*73": 0,
+    "babbo 2": 0,
+    "lefleurdumal": 0,
+    "ᵛₛ✨Gerlando": 0,
+    "Kakashi Hatake": 0,
+    "Gall": 0,
+    "Andrea": 0,
+    "ᵛₛ✨ DIANA": 0
+   }
   }
  ],
  "warnings": [],
@@ -8069,6 +8105,43 @@
     "#20Y0QJR2": 179740,
     "#P99C9GVY": 72220,
     "#GJ9C2JQPY": 5100
+   },
+   "2026-12": {
+    "#2PL08PGQ2": 422445,
+    "#989JGRCGR": 221860,
+    "#828UCPYLJ": 320820,
+    "#JG8YQ2PG": 234610,
+    "#QGY82J8YU": 158750,
+    "#Y9PY9J9RL": 257065,
+    "#L0PVQPVG8": 214220,
+    "#LVJJVULP9": 145620,
+    "#PR2CJQJG9": 385865,
+    "#22QGLRR8U": 251180,
+    "#9GLCVPL": 251400,
+    "#JG9U2CJC": 294280,
+    "#9U8LRQUY": 319640,
+    "#2YLRPQJYU": 432165,
+    "#LLURLRQ2": 204100,
+    "#2PLGY0LUQ": 388675,
+    "#LUPCPVR20": 312670,
+    "#LJVVC8PQ2": 369955,
+    "#9LYL0QC": 219730,
+    "#G9QRGVRLP": 132000,
+    "#280V80URU": 536755,
+    "#Q0P2CG2PU": 227725,
+    "#RUG2QQ22": 340490,
+    "#Y9CRVQU9Y": 423325,
+    "#QLJLV2CYQ": 209150,
+    "#8VQPPLLPG": 150580,
+    "#YGLRCCJQ8": 348795,
+    "#8U0099VY": 542650,
+    "#PGCQ8RQLG": 101365,
+    "#9UGRGY0YJ": 269675,
+    "#8GUP8VP88": 218645,
+    "#Q0PCUL8R": 420615,
+    "#YC90YGY9Y": 295625,
+    "#20Y0QJR2": 179740,
+    "#R9UCR9GPR": 0
    }
   }
  }
