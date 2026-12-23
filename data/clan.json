@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-22 22:17 UTC",
+  "updated": "2026-12-23 02:43 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,32 +112,32 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "22/12/26, 23:17",
-   "total": 56617,
+   "asOf": "23/12/26, 03:43",
+   "total": 57605,
    "by": {
-    "#2PL08PGQ2": 371,
+    "#2PL08PGQ2": 465,
     "#989JGRCGR": 1894,
     "#828UCPYLJ": 273,
     "#QGY82J8YU": 560,
     "#JG8YQ2PG": 876,
-    "#Y9PY9J9RL": 4894,
-    "#L0PVQPVG8": 4873,
+    "#Y9PY9J9RL": 5136,
+    "#L0PVQPVG8": 5242,
     "#LVJJVULP9": 978,
+    "#9GLCVPL": 1104,
     "#22QGLRR8U": 1043,
-    "#9GLCVPL": 1044,
     "#PR2CJQJG9": 282,
     "#LJVVC8PQ2": 249,
-    "#9U8LRQUY": 399,
     "#JG9U2CJC": 229,
-    "#LLURLRQ2": 1180,
+    "#9U8LRQUY": 399,
+    "#LLURLRQ2": 1240,
     "#2YLRPQJYU": 2534,
     "#9LYL0QC": 1536,
-    "#2PLGY0LUQ": 903,
+    "#2PLGY0LUQ": 997,
     "#G9QRGVRLP": 6934,
     "#LUPCPVR20": 1029,
     "#280V80URU": 3242,
     "#Q0P2CG2PU": 673,
-    "#RUG2QQ22": 1134,
+    "#RUG2QQ22": 1203,
     "#Y9CRVQU9Y": 4063,
     "#QLJLV2CYQ": 2177,
     "#PGCQ8RQLG": 262,
@@ -162,7 +162,7 @@
    "joined": "2026-12-18",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 371
+   "donations": 465
   },
   {
    "tag": "#989JGRCGR",
@@ -212,7 +212,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 4894
+   "donations": 5136
   },
   {
    "tag": "#L0PVQPVG8",
@@ -222,7 +222,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 4873
+   "donations": 5242
   },
   {
    "tag": "#LVJJVULP9",
@@ -235,6 +235,16 @@
    "donations": 978
   },
   {
+   "tag": "#9GLCVPL",
+   "name": "ᵛₛ✨ Andrea❤️",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 1104
+  },
+  {
    "tag": "#22QGLRR8U",
    "name": "ᵛₛ✨ClishonStenx",
    "th": 19,
@@ -243,16 +253,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 1043
-  },
-  {
-   "tag": "#9GLCVPL",
-   "name": "ᵛₛ✨ Andrea❤️",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 1044
   },
   {
    "tag": "#PR2CJQJG9",
@@ -275,16 +275,6 @@
    "donations": 249
   },
   {
-   "tag": "#9U8LRQUY",
-   "name": "Aron",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-10",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 399
-  },
-  {
    "tag": "#JG9U2CJC",
    "name": "fedisbam",
    "th": 19,
@@ -295,6 +285,16 @@
    "donations": 229
   },
   {
+   "tag": "#9U8LRQUY",
+   "name": "Aron",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 399
+  },
+  {
    "tag": "#LLURLRQ2",
    "name": "Gabbo",
    "th": 19,
@@ -302,7 +302,7 @@
    "joined": "2026-12-14",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1180
+   "donations": 1240
   },
   {
    "tag": "#2YLRPQJYU",
@@ -332,7 +332,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 903
+   "donations": 997
   },
   {
    "tag": "#G9QRGVRLP",
@@ -382,7 +382,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1134
+   "donations": 1203
   },
   {
    "tag": "#Y9CRVQU9Y",
@@ -3377,7 +3377,10 @@
      null
     ],
     "DaxIlmatto": [
-     null,
+     {
+      "s": 3,
+      "eth": 19
+     },
      null
     ],
     "ninja di Bari": [
@@ -3409,7 +3412,10 @@
      }
     ],
     "Caronte": [
-     null,
+     {
+      "s": 3,
+      "eth": 19
+     },
      null
     ],
     "CONAN": [
@@ -3417,10 +3423,16 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "RUSTA®️": [
-     null,
+     {
+      "s": 2,
+      "eth": 19
+     },
      null
     ],
     "ishtarr": [
@@ -3471,7 +3483,10 @@
      null
     ],
     "Gabbo": [
-     null,
+     {
+      "s": 1,
+      "eth": 19
+     },
      null
     ],
     "MajiinVeg": [
@@ -3479,7 +3494,10 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "ᵛₛ✨ Scarab": [
      null,
@@ -3879,21 +3897,21 @@
    "id": "2026-12",
    "label": "Giochi di dicembre",
    "pts": {
-    "DaxIlmatto": 2450,
+    "DaxIlmatto": 4000,
     "boloultra": 0,
     "pachino1234": 0,
     "viruss": 700,
-    "ishtarr": 900,
+    "ishtarr": 1300,
     "Caronte": 1400,
-    "CONAN": 1700,
+    "CONAN": 1900,
     "ninja di Bari": 800,
     "michele": 1800,
-    "ᵛₛ✨ClishonStenx": 600,
+    "ᵛₛ✨ClishonStenx": 1200,
     "ᵛₛ✨ Andrea❤️": 1100,
-    "fedisbam": 0,
+    "fedisbam": 1500,
     "Aron": 150,
     "ᵛₛ✨ Mac": 2400,
-    "Gabbo": 2400,
+    "Gabbo": 4000,
     "RUSTA®️": 0,
     "ᵛₛ✨ Scarab": 0,
     "invisibile": 4000,
