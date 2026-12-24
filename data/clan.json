@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-23 22:02 UTC",
+  "updated": "2026-12-24 02:52 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,13 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-23T23:34:36.051Z",
+    "type": "leave",
+    "tag": "#2PL08PGQ2",
+    "name": "DaxIlmatto",
+    "townHallLevel": 19
+   },
    {
     "time": "2026-12-23T15:31:28.745Z",
     "type": "leave",
@@ -101,37 +108,29 @@
     "tag": "#LJVVC8PQ2",
     "name": "invisibile",
     "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-20T22:58:59.173Z",
-    "type": "leave",
-    "tag": "#Q0VRYP2PR",
-    "name": "FlapZ",
-    "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "23/12/26, 23:02",
-   "total": 59868,
+   "asOf": "24/12/26, 03:52",
+   "total": 59498,
    "by": {
-    "#2PL08PGQ2": 588,
     "#989JGRCGR": 1894,
     "#828UCPYLJ": 333,
     "#JG8YQ2PG": 11,
     "#QGY82J8YU": 613,
     "#Y9PY9J9RL": 5442,
-    "#L0PVQPVG8": 5616,
+    "#L0PVQPVG8": 5678,
     "#PR2CJQJG9": 282,
-    "#9GLCVPL": 1249,
     "#LVJJVULP9": 1038,
+    "#9GLCVPL": 1249,
     "#LJVVC8PQ2": 382,
     "#22QGLRR8U": 1137,
-    "#2YLRPQJYU": 2959,
-    "#JG9U2CJC": 229,
     "#9U8LRQUY": 399,
+    "#2YLRPQJYU": 3053,
+    "#JG9U2CJC": 229,
     "#LLURLRQ2": 1304,
-    "#G9QRGVRLP": 7464,
+    "#G9QRGVRLP": 7526,
     "#9LYL0QC": 158,
     "#2PLGY0LUQ": 1091,
     "#LUPCPVR20": 1196,
@@ -154,16 +153,6 @@
   "demo": []
  },
  "players": [
-  {
-   "tag": "#2PL08PGQ2",
-   "name": "DaxIlmatto",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-18",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 588
-  },
   {
    "tag": "#989JGRCGR",
    "name": "boloultra",
@@ -222,7 +211,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 5616
+   "donations": 5678
   },
   {
    "tag": "#PR2CJQJG9",
@@ -235,16 +224,6 @@
    "donations": 282
   },
   {
-   "tag": "#9GLCVPL",
-   "name": "ᵛₛ✨ Andrea❤️",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 1249
-  },
-  {
    "tag": "#LVJJVULP9",
    "name": "ninja di Bari",
    "th": 19,
@@ -253,6 +232,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 1038
+  },
+  {
+   "tag": "#9GLCVPL",
+   "name": "ᵛₛ✨ Andrea❤️",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 1249
   },
   {
    "tag": "#LJVVC8PQ2",
@@ -275,6 +264,16 @@
    "donations": 1137
   },
   {
+   "tag": "#9U8LRQUY",
+   "name": "Aron",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 399
+  },
+  {
    "tag": "#2YLRPQJYU",
    "name": "ᵛₛ✨ Mac",
    "th": 19,
@@ -282,7 +281,7 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2959
+   "donations": 3053
   },
   {
    "tag": "#JG9U2CJC",
@@ -293,16 +292,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 229
-  },
-  {
-   "tag": "#9U8LRQUY",
-   "name": "Aron",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-10",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 399
   },
   {
    "tag": "#LLURLRQ2",
@@ -322,7 +311,7 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 7464
+   "donations": 7526
   },
   {
    "tag": "#9LYL0QC",
@@ -3995,7 +3984,7 @@
     "boloultra": 2100,
     "pachino1234": 1200,
     "viruss": 700,
-    "ishtarr": 1900,
+    "ishtarr": 2500,
     "Caronte": 3600,
     "CONAN": 4000,
     "ninja di Bari": 800,
@@ -4003,7 +3992,7 @@
     "ᵛₛ✨ClishonStenx": 1200,
     "ᵛₛ✨ Andrea❤️": 1900,
     "fedisbam": 1500,
-    "Aron": 350,
+    "Aron": 1250,
     "ᵛₛ✨ Mac": 4000,
     "Gabbo": 4000,
     "RUSTA®️": 900,
