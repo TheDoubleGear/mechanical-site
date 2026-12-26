@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-25 22:03 UTC",
+  "updated": "2026-12-26 02:30 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -14,7 +14,7 @@
     "id": 48000017,
     "name": "Champion League II"
    },
-   "warWins": 284,
+   "warWins": 285,
    "location": {
     "id": 32000120,
     "name": "Italy",
@@ -112,8 +112,8 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "25/12/26, 23:03",
-   "total": 64362,
+   "asOf": "26/12/26, 03:30",
+   "total": 64638,
    "by": {
     "#2PL08PGQ2": 6,
     "#989JGRCGR": 2278,
@@ -121,19 +121,19 @@
     "#JG8YQ2PG": 11,
     "#QGY82J8YU": 613,
     "#Y9PY9J9RL": 5776,
-    "#L0PVQPVG8": 6200,
+    "#L0PVQPVG8": 6292,
     "#9U8LRQUY": 5,
     "#LVJJVULP9": 1202,
-    "#9GLCVPL": 6,
+    "#9GLCVPL": 66,
     "#22QGLRR8U": 1620,
     "#PR2CJQJG9": 420,
+    "#JG9U2CJC": 183,
     "#2YLRPQJYU": 4010,
-    "#JG9U2CJC": 119,
     "#LJVVC8PQ2": 807,
     "#G9QRGVRLP": 8163,
     "#9LYL0QC": 346,
     "#LLURLRQ2": 1524,
-    "#LUPCPVR20": 1320,
+    "#LUPCPVR20": 1380,
     "#2PLGY0LUQ": 1224,
     "#280V80URU": 3306,
     "#Q0P2CG2PU": 787,
@@ -222,7 +222,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 6200
+   "donations": 6292
   },
   {
    "tag": "#9U8LRQUY",
@@ -252,7 +252,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 6
+   "donations": 66
   },
   {
    "tag": "#22QGLRR8U",
@@ -275,6 +275,16 @@
    "donations": 420
   },
   {
+   "tag": "#JG9U2CJC",
+   "name": "fedisbam",
+   "th": 19,
+   "role": "member",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 183
+  },
+  {
    "tag": "#2YLRPQJYU",
    "name": "ᵛₛ✨ Mac",
    "th": 19,
@@ -283,16 +293,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 4010
-  },
-  {
-   "tag": "#JG9U2CJC",
-   "name": "fedisbam",
-   "th": 19,
-   "role": "member",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 119
   },
   {
    "tag": "#LJVVC8PQ2",
@@ -342,7 +342,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1320
+   "donations": 1380
   },
   {
    "tag": "#2PLGY0LUQ",
@@ -4302,8 +4302,8 @@
     "ninja di Bari": 4000,
     "michele": 2600,
     "ᵛₛ✨ClishonStenx": 4000,
-    "ᵛₛ✨ Andrea❤️": 3100,
-    "fedisbam": 2900,
+    "ᵛₛ✨ Andrea❤️": 3900,
+    "fedisbam": 3500,
     "Aron": 4000,
     "ᵛₛ✨ Mac": 4000,
     "Gabbo": 4000,
