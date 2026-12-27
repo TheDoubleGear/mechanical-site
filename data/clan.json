@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-26 23:25 UTC",
+  "updated": "2026-12-27 02:43 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,48 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-27T01:17:02.915Z",
+    "type": "leave",
+    "tag": "#L82VG002J",
+    "name": "Ｙａｓｓｍｉｎ ♪",
+    "townHallLevel": 18
+   },
+   {
+    "time": "2026-12-27T01:17:02.915Z",
+    "type": "leave",
+    "tag": "#YCVJJRUL9",
+    "name": "Itachi Uchiha",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-27T01:05:06.060Z",
+    "type": "join",
+    "tag": "#L82VG002J",
+    "name": "Ｙａｓｓｍｉｎ ♪",
+    "townHallLevel": 18
+   },
+   {
+    "time": "2026-12-27T01:05:06.060Z",
+    "type": "join",
+    "tag": "#YCVJJRUL9",
+    "name": "Itachi Uchiha",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-27T00:05:29.858Z",
+    "type": "leave",
+    "tag": "#P99C9GVY",
+    "name": "Young B",
+    "townHallLevel": 18
+   },
+   {
+    "time": "2026-12-26T23:53:28.468Z",
+    "type": "leave",
+    "tag": "#9PJUL82RU",
+    "name": "Galaxy junior",
+    "townHallLevel": 17
+   },
    {
     "time": "2026-12-26T17:28:59.744Z",
     "type": "join",
@@ -66,60 +108,18 @@
     "tag": "#P99C9GVY",
     "name": "Young B",
     "townHallLevel": 18
-   },
-   {
-    "time": "2026-12-25T14:30:42.809Z",
-    "type": "leave",
-    "tag": "#VY2U8PYJ",
-    "name": "Galaxy",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-25T11:39:51.825Z",
-    "type": "leave",
-    "tag": "#PG9JGRRCJ",
-    "name": "BAD : BOY",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-25T10:51:03.185Z",
-    "type": "join",
-    "tag": "#PG9JGRRCJ",
-    "name": "BAD : BOY",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-24T20:58:04.403Z",
-    "type": "join",
-    "tag": "#VY2U8PYJ",
-    "name": "Galaxy",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-24T16:27:33.632Z",
-    "type": "join",
-    "tag": "#2PL08PGQ2",
-    "name": "DaxIlmatto",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-23T23:34:36.051Z",
-    "type": "leave",
-    "tag": "#2PL08PGQ2",
-    "name": "DaxIlmatto",
-    "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "27/12/26, 00:25",
-   "total": 67135,
+   "asOf": "27/12/26, 03:43",
+   "total": 67365,
    "by": {
     "#2PL08PGQ2": 6,
-    "#989JGRCGR": 2548,
+    "#989JGRCGR": 2672,
     "#828UCPYLJ": 333,
     "#JG8YQ2PG": 11,
-    "#QGY82J8YU": 668,
+    "#QGY82J8YU": 774,
     "#Y9PY9J9RL": 6236,
     "#L0PVQPVG8": 6534,
     "#9U8LRQUY": 190,
@@ -147,9 +147,7 @@
     "#8GUP8VP88": 345,
     "#Q0PCUL8R": 914,
     "#YC90YGY9Y": 57,
-    "#9PJUL82RU": 0,
     "#20Y0QJR2": 1,
-    "#P99C9GVY": 0,
     "#R9UCR9GPR": 0
    }
   },
@@ -174,7 +172,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2548
+   "donations": 2672
   },
   {
    "tag": "#828UCPYLJ",
@@ -204,7 +202,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 668
+   "donations": 774
   },
   {
    "tag": "#Y9PY9J9RL",
@@ -477,16 +475,6 @@
    "donations": 57
   },
   {
-   "tag": "#9PJUL82RU",
-   "name": "Galaxy junior",
-   "th": 17,
-   "role": "admin",
-   "joined": "2026-12-26",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 0
-  },
-  {
    "tag": "#20Y0QJR2",
    "name": "Andrea",
    "th": 18,
@@ -495,16 +483,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 1
-  },
-  {
-   "tag": "#P99C9GVY",
-   "name": "Young B",
-   "th": 18,
-   "role": "admin",
-   "joined": "2026-12-26",
-   "lastCwl": "",
-   "warPref": "out",
-   "donations": 0
   },
   {
    "tag": "#R9UCR9GPR",
@@ -4082,7 +4060,10 @@
      }
     ],
     "michele": [
-     null,
+     {
+      "s": 3,
+      "eth": 19
+     },
      null
     ],
     "ᵛₛ✨ClishonStenx": [
@@ -4491,6 +4472,7 @@
     "ax": 6,
     "DaxIlmatto": 6,
     "ninja di Bari": 6,
+    "Svik86": 6,
     "Young B": 6,
     "RUSTA®️": 6,
     "fedisbam": 6,
@@ -4520,7 +4502,7 @@
    "label": "Giochi di dicembre",
    "pts": {
     "DaxIlmatto": 4000,
-    "boloultra": 2900,
+    "boloultra": 3700,
     "pachino1234": 1500,
     "viruss": 1700,
     "ishtarr": 4000,
