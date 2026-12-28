@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-27 21:15 UTC",
+  "updated": "2026-12-28 01:28 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,20 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-27T22:32:52.989Z",
+    "type": "leave",
+    "tag": "#G82QRC09Y",
+    "name": "ᵛₛ✨ Rikas",
+    "townHallLevel": 19
+   },
+   {
+    "time": "2026-12-27T21:33:43.815Z",
+    "type": "leave",
+    "tag": "#QLJLV2CYQ",
+    "name": "lando",
+    "townHallLevel": 19
+   },
    {
     "time": "2026-12-27T16:11:51.192Z",
     "type": "join",
@@ -94,30 +108,16 @@
     "tag": "#22QGLRR8U",
     "name": "ᵛₛ✨ClishonStenx",
     "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-26T16:52:53.905Z",
-    "type": "leave",
-    "tag": "#22QGLRR8U",
-    "name": "ᵛₛ✨ClishonStenx",
-    "townHallLevel": 19
-   },
-   {
-    "time": "2026-12-26T13:52:54.634Z",
-    "type": "join",
-    "tag": "#9PJUL82RU",
-    "name": "Galaxy junior",
-    "townHallLevel": 17
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "27/12/26, 22:15",
-   "total": 71328,
+   "asOf": "28/12/26, 02:28",
+   "total": 69420,
    "by": {
     "#2PL08PGQ2": 344,
     "#JG8YQ2PG": 11,
-    "#989JGRCGR": 2796,
+    "#989JGRCGR": 3078,
     "#828UCPYLJ": 333,
     "#QGY82J8YU": 911,
     "#Y9PY9J9RL": 6236,
@@ -127,21 +127,19 @@
     "#2YLRPQJYU": 4416,
     "#9U8LRQUY": 404,
     "#G9QRGVRLP": 9321,
-    "#PR2CJQJG9": 128,
+    "#PR2CJQJG9": 222,
     "#LUPCPVR20": 1818,
     "#LVJJVULP9": 1268,
     "#LLURLRQ2": 2038,
     "#JG9U2CJC": 323,
-    "#2PLGY0LUQ": 1224,
     "#LJVVC8PQ2": 1072,
-    "#9LYL0QC": 410,
+    "#2PLGY0LUQ": 1224,
+    "#9LYL0QC": 474,
     "#280V80URU": 3942,
     "#Q0P2CG2PU": 0,
     "#8VQPPLLPG": 1623,
     "#Y9CRVQU9Y": 4686,
-    "#G82QRC09Y": 79,
     "#RUG2QQ22": 3079,
-    "#QLJLV2CYQ": 2269,
     "#PGCQ8RQLG": 262,
     "#YGLRCCJQ8": 1960,
     "#8U0099VY": 11445,
@@ -183,7 +181,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 2796
+   "donations": 3078
   },
   {
    "tag": "#828UCPYLJ",
@@ -283,7 +281,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 128
+   "donations": 222
   },
   {
    "tag": "#LUPCPVR20",
@@ -326,16 +324,6 @@
    "donations": 323
   },
   {
-   "tag": "#2PLGY0LUQ",
-   "name": "RUSTA®️",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 1224
-  },
-  {
    "tag": "#LJVVC8PQ2",
    "name": "invisibile",
    "th": 19,
@@ -346,6 +334,16 @@
    "donations": 1072
   },
   {
+   "tag": "#2PLGY0LUQ",
+   "name": "RUSTA®️",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 1224
+  },
+  {
    "tag": "#9LYL0QC",
    "name": "Svik86",
    "th": 19,
@@ -353,7 +351,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 410
+   "donations": 474
   },
   {
    "tag": "#280V80URU",
@@ -396,16 +394,6 @@
    "donations": 4686
   },
   {
-   "tag": "#G82QRC09Y",
-   "name": "ᵛₛ✨ Rikas",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-27",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 79
-  },
-  {
    "tag": "#RUG2QQ22",
    "name": "ax",
    "th": 19,
@@ -414,16 +402,6 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 3079
-  },
-  {
-   "tag": "#QLJLV2CYQ",
-   "name": "lando",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 2269
   },
   {
    "tag": "#PGCQ8RQLG",
@@ -4625,11 +4603,13 @@
     "ᵛₛ✨ Mac": 6,
     "michele": 6,
     "ᵛₛ✨ClishonStenx": 6,
+    "ᵛₛ✨Gerlando": 6,
     "Gabbo": 6,
     "MajiinVeg": 6,
     "ᵛₛ✨ Scarab": 6,
     "<LEONE>*73": 6,
     "Galaxy": 6,
+    "babbo 2": 6,
     "invisibile": 6,
     "ᵛₛ✨ Kocis": 6,
     "ᵛₛ✨ Andrea❤️": 6,
