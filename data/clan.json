@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-29 23:51 UTC",
+  "updated": "2026-12-30 04:59 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,11 +112,11 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "30/12/26, 00:51",
-   "total": 7389,
+   "asOf": "30/12/26, 05:59",
+   "total": 7674,
    "by": {
     "#2PL08PGQ2": 832,
-    "#989JGRCGR": 764,
+    "#989JGRCGR": 768,
     "#JG8YQ2PG": 0,
     "#9U8LRQUY": 0,
     "#22QGLRR8U": 500,
@@ -127,8 +127,8 @@
     "#PR2CJQJG9": 406,
     "#9GLCVPL": 166,
     "#LJVVC8PQ2": 167,
-    "#2PLGY0LUQ": 6,
     "#280V80URU": 421,
+    "#2PLGY0LUQ": 6,
     "#LLURLRQ2": 124,
     "#JG9U2CJC": 0,
     "#Q0P2CG2PU": 0,
@@ -137,11 +137,11 @@
     "#2YLRPQJYU": 207,
     "#G9QRGVRLP": 408,
     "#LVJJVULP9": 53,
-    "#Y9CRVQU9Y": 398,
+    "#Y9CRVQU9Y": 491,
     "#RUG2QQ22": 676,
     "#9LYL0QC": 0,
     "#8GUP8VP88": 62,
-    "#8U0099VY": 998,
+    "#8U0099VY": 1186,
     "#PGCQ8RQLG": 29,
     "#Q0PCUL8R": 0,
     "#YC90YGY9Y": 0,
@@ -170,7 +170,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 764
+   "donations": 768
   },
   {
    "tag": "#JG8YQ2PG",
@@ -273,16 +273,6 @@
    "donations": 167
   },
   {
-   "tag": "#2PLGY0LUQ",
-   "name": "RUSTA®️",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 6
-  },
-  {
    "tag": "#280V80URU",
    "name": "leo",
    "th": 19,
@@ -291,6 +281,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 421
+  },
+  {
+   "tag": "#2PLGY0LUQ",
+   "name": "RUSTA®️",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 6
   },
   {
    "tag": "#LLURLRQ2",
@@ -380,7 +380,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 398
+   "donations": 491
   },
   {
    "tag": "#RUG2QQ22",
@@ -420,7 +420,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 998
+   "donations": 1186
   },
   {
    "tag": "#PGCQ8RQLG",
