@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-30 04:59 UTC",
+  "updated": "2026-12-30 12:42 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -25,6 +25,13 @@
    "description": "Non siamo un clan, siamo una squadra🔥\nCostanti nella crescita, affamati di vittorie. Se hai una buona base e vuoi fare la differenza, entra ora e fatti conoscere⚔️\nInsieme ci eleviamo, insieme conquistiamo. Più uniti, più in alto, più lontano✨"
   },
   "moves": [
+   {
+    "time": "2026-12-30T10:47:08.175Z",
+    "type": "leave",
+    "tag": "#2PL08PGQ2",
+    "name": "DaxIlmatto",
+    "townHallLevel": 19
+   },
    {
     "time": "2026-12-29T22:06:33.740Z",
     "type": "leave",
@@ -101,22 +108,14 @@
     "tag": "#L82VG002J",
     "name": "Ｙａｓｓｍｉｎ ♪",
     "townHallLevel": 18
-   },
-   {
-    "time": "2026-12-27T01:17:02.915Z",
-    "type": "leave",
-    "tag": "#YCVJJRUL9",
-    "name": "Itachi Uchiha",
-    "townHallLevel": 19
    }
   ],
   "don": {
    "src": "live",
-   "asOf": "30/12/26, 05:59",
-   "total": 7674,
+   "asOf": "30/12/26, 13:42",
+   "total": 7282,
    "by": {
-    "#2PL08PGQ2": 832,
-    "#989JGRCGR": 768,
+    "#989JGRCGR": 832,
     "#JG8YQ2PG": 0,
     "#9U8LRQUY": 0,
     "#22QGLRR8U": 500,
@@ -124,21 +123,21 @@
     "#L0PVQPVG8": 422,
     "#Y9PY9J9RL": 0,
     "#8VQPPLLPG": 548,
-    "#PR2CJQJG9": 406,
+    "#PR2CJQJG9": 501,
     "#9GLCVPL": 166,
     "#LJVVC8PQ2": 167,
-    "#280V80URU": 421,
     "#2PLGY0LUQ": 6,
+    "#280V80URU": 421,
     "#LLURLRQ2": 124,
     "#JG9U2CJC": 0,
     "#Q0P2CG2PU": 0,
-    "#LUPCPVR20": 202,
+    "#LUPCPVR20": 222,
+    "#G9QRGVRLP": 468,
     "#QGY82J8YU": 0,
     "#2YLRPQJYU": 207,
-    "#G9QRGVRLP": 408,
-    "#LVJJVULP9": 53,
+    "#LVJJVULP9": 117,
     "#Y9CRVQU9Y": 491,
-    "#RUG2QQ22": 676,
+    "#RUG2QQ22": 813,
     "#9LYL0QC": 0,
     "#8GUP8VP88": 62,
     "#8U0099VY": 1186,
@@ -153,16 +152,6 @@
  },
  "players": [
   {
-   "tag": "#2PL08PGQ2",
-   "name": "DaxIlmatto",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-24",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 832
-  },
-  {
    "tag": "#989JGRCGR",
    "name": "boloultra",
    "th": 19,
@@ -170,7 +159,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 768
+   "donations": 832
   },
   {
    "tag": "#JG8YQ2PG",
@@ -250,7 +239,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 406
+   "donations": 501
   },
   {
    "tag": "#9GLCVPL",
@@ -273,16 +262,6 @@
    "donations": 167
   },
   {
-   "tag": "#280V80URU",
-   "name": "leo",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-10",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 421
-  },
-  {
    "tag": "#2PLGY0LUQ",
    "name": "RUSTA®️",
    "th": 19,
@@ -291,6 +270,16 @@
    "lastCwl": "",
    "warPref": "in",
    "donations": 6
+  },
+  {
+   "tag": "#280V80URU",
+   "name": "leo",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-10",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 421
   },
   {
    "tag": "#LLURLRQ2",
@@ -330,7 +319,17 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 202
+   "donations": 222
+  },
+  {
+   "tag": "#G9QRGVRLP",
+   "name": "ᵛₛ✨ Kocis",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-12-07",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 468
   },
   {
    "tag": "#QGY82J8YU",
@@ -353,16 +352,6 @@
    "donations": 207
   },
   {
-   "tag": "#G9QRGVRLP",
-   "name": "ᵛₛ✨ Kocis",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-07",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 408
-  },
-  {
    "tag": "#LVJJVULP9",
    "name": "ninja di Bari",
    "th": 19,
@@ -370,7 +359,7 @@
    "joined": "2026-12-14",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 53
+   "donations": 117
   },
   {
    "tag": "#Y9CRVQU9Y",
@@ -390,7 +379,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 676
+   "donations": 813
   },
   {
    "tag": "#9LYL0QC",
