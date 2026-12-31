@@ -3,7 +3,7 @@
   "clan": "ViCtOrY SqUaD",
   "tag": "#CYG089CY",
   "season": "Dicembre 2026",
-  "updated": "2026-12-31 01:13 UTC",
+  "updated": "2026-12-31 08:19 UTC",
   "source": "api",
   "test": true,
   "info": {
@@ -112,8 +112,8 @@
   ],
   "don": {
    "src": "live",
-   "asOf": "31/12/26, 02:13",
-   "total": 10756,
+   "asOf": "31/12/26, 09:19",
+   "total": 11123,
    "by": {
     "#2PL08PGQ2": 287,
     "#989JGRCGR": 868,
@@ -127,21 +127,21 @@
     "#Q0P2CG2PU": 59,
     "#PR2CJQJG9": 501,
     "#9GLCVPL": 228,
+    "#2PLGY0LUQ": 161,
+    "#280V80URU": 948,
     "#LJVVC8PQ2": 167,
-    "#2PLGY0LUQ": 106,
-    "#280V80URU": 888,
     "#LLURLRQ2": 124,
     "#JG9U2CJC": 64,
-    "#LUPCPVR20": 387,
     "#2YLRPQJYU": 523,
-    "#G9QRGVRLP": 835,
+    "#LUPCPVR20": 387,
+    "#G9QRGVRLP": 929,
     "#QGY82J8YU": 206,
     "#LVJJVULP9": 117,
-    "#Y9CRVQU9Y": 708,
+    "#Y9CRVQU9Y": 772,
     "#RUG2QQ22": 1129,
     "#9LYL0QC": 0,
     "#8GUP8VP88": 62,
-    "#8U0099VY": 1686,
+    "#8U0099VY": 1780,
     "#PGCQ8RQLG": 29,
     "#Q0PCUL8R": 0,
     "#YC90YGY9Y": 0,
@@ -273,16 +273,6 @@
    "donations": 228
   },
   {
-   "tag": "#LJVVC8PQ2",
-   "name": "invisibile",
-   "th": 19,
-   "role": "admin",
-   "joined": "2026-12-21",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 167
-  },
-  {
    "tag": "#2PLGY0LUQ",
    "name": "RUSTA®️",
    "th": 19,
@@ -290,7 +280,7 @@
    "joined": "2026-12-11",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 106
+   "donations": 161
   },
   {
    "tag": "#280V80URU",
@@ -300,7 +290,17 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 888
+   "donations": 948
+  },
+  {
+   "tag": "#LJVVC8PQ2",
+   "name": "invisibile",
+   "th": 19,
+   "role": "admin",
+   "joined": "2026-12-21",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 167
   },
   {
    "tag": "#LLURLRQ2",
@@ -323,16 +323,6 @@
    "donations": 64
   },
   {
-   "tag": "#LUPCPVR20",
-   "name": "ᵛₛ✨ Scarab",
-   "th": 19,
-   "role": "coLeader",
-   "joined": "2026-12-11",
-   "lastCwl": "",
-   "warPref": "in",
-   "donations": 387
-  },
-  {
    "tag": "#2YLRPQJYU",
    "name": "ᵛₛ✨ Mac",
    "th": 19,
@@ -343,6 +333,16 @@
    "donations": 523
   },
   {
+   "tag": "#LUPCPVR20",
+   "name": "ᵛₛ✨ Scarab",
+   "th": 19,
+   "role": "coLeader",
+   "joined": "2026-12-11",
+   "lastCwl": "",
+   "warPref": "in",
+   "donations": 387
+  },
+  {
    "tag": "#G9QRGVRLP",
    "name": "ᵛₛ✨ Kocis",
    "th": 19,
@@ -350,7 +350,7 @@
    "joined": "2026-12-07",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 835
+   "donations": 929
   },
   {
    "tag": "#QGY82J8YU",
@@ -380,7 +380,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 708
+   "donations": 772
   },
   {
    "tag": "#RUG2QQ22",
@@ -420,7 +420,7 @@
    "joined": "2026-12-10",
    "lastCwl": "",
    "warPref": "in",
-   "donations": 1686
+   "donations": 1780
   },
   {
    "tag": "#PGCQ8RQLG",
@@ -4645,7 +4645,10 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 1,
+      "eth": 19
+     }
     ],
     "ishtarr": [
      null,
@@ -4671,7 +4674,10 @@
       "s": 3,
       "eth": 19
      },
-     null
+     {
+      "s": 3,
+      "eth": 19
+     }
     ],
     "michele": [
      null,
@@ -4730,7 +4736,10 @@
      null
     ],
     "invisibile": [
-     null,
+     {
+      "s": 3,
+      "eth": 19
+     },
      null
     ],
     "ᵛₛ✨ Kocis": [
